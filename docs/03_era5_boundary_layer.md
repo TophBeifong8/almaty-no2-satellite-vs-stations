@@ -22,7 +22,7 @@ Notebook: `notebooks/03_era5_boundary_layer.ipynb`
 
 My first choice was the cell closest to the city center (43.25 N, 77.0 E). Its mean surface pressure was 850 hPa. That is about 1500 m above sea level, while the city lies at 600–1000 m. The cell covers the city and the mountains above it, so the model puts the ground too high.
 
-This broke the inversion check. I first used the temperature at the 850 hPa level, but in this cell the 850 hPa level is at the ground or below it. In winter that gave an inversion on 88% and 96% of days, which is not realistic.
+This broke the inversion check. I first used the temperature at the 850 hPa level, but in this cell the surface pressure is below 850 hPa on about 4 winter days out of 10 (and on almost every summer day), so the 850 hPa level is under the ground on those days. On the other days it is only a little above the ground. In winter that gave an inversion on 88% and 96% of days, which is not realistic.
 
 I printed the mean surface pressure of all cells around Almaty:
 
@@ -48,6 +48,8 @@ The city sits on a steep slope, so no single cell fits it. The row at 43.50 N is
 | Winter 2023/24 | 91 | 93 | 252 |
 
 BLH is 2–3 times higher in the north cells. The city lies between the two, so I can not say which one is closer to the truth. I run the analysis with both.
+
+I call the series from these two cells a regional proxy: it describes the weather on the plain just north of the city, not the air right above each station.
 
 ## Inversion
 

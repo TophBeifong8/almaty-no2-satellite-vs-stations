@@ -16,7 +16,7 @@ Notebook: `notebooks/04_combine_and_analyse.ipynb`
 6. Stations are very different from each other (near a road or not, near houses with coal stoves or not). I am interested in how a station changes from day to day, so I subtracted each station's own mean first.
 7. I fitted simple linear models for each season, from only the satellite up to the satellite plus all the weather, and compared how much of the change each one explains.
 8. To see how sure I am, I resampled the days 500 times and looked at the range of the coefficients. I resampled whole days, not single rows, because all stations share the same weather and the same satellite day.
-9. As a test on new stations, I left one station out, fitted the model on the others and predicted the one left out.
+9. As a test, I left one station out, fitted the model on the others and predicted the one left out. The station means are taken out before this (step 6), and the mean of the left-out station comes from its own data. So this tests if the model predicts the day-to-day change of a station I did not use for fitting. It does not test if it can predict the NO₂ level of a completely new station.
 10. For the direct comparison I took the third of the days with the lowest boundary layer (shallow) and the third with the highest (deep), for each season, and compared the medians.
 
 Table I used: `data/processed/combined_station_day.csv` (944 rows). After dropping values below 3 µg/m³ there are 871 rows: 346 in summer 2021 (75 days), 310 in winter 2021/22 (70 days) and 215 in winter 2023/24 (48 days).
@@ -56,7 +56,7 @@ What I see:
 - The satellite column does not follow the stations. On shallow days it is 14% lower in winter 2021/22 and 29% higher in winter 2023/24, and both ranges include zero. So I can only say that the column shows no clear change, not that it goes down.
 - In summer the boundary layer does nothing for the stations (the range includes zero). This is my control: in summer the layer is deep and does not limit anything. The satellite column is higher on the days with a shallower layer in summer (+44%). I do not know why. It shows that the satellite value changes with the weather in other ways too.
 - The inversion adds almost nothing once the boundary layer height is in the model. A low layer and an inversion are mostly the same thing seen in two ways.
-- Leaving one station out gives 0.35 in winter 2021/22 and 0.33 in winter 2023/24 for the model with the boundary layer, close to the fit on all stations. The model is not tuned to single stations.
+- Leaving one station out gives 0.35 in winter 2021/22 and 0.33 in winter 2023/24 for the model with the boundary layer, close to the fit on all stations. The model is not tuned to single stations. This is about the day-to-day change, not about the level of a new station.
 
 Figures:
 
@@ -79,14 +79,15 @@ I repeated the fit with other choices (model with satellite and boundary layer, 
 - Permutation test: I mixed up the labels shallow and deep between the days 5000 times and counted how often a difference as large as the real one appears by chance. For the stations in winter 2021/22 this never happened (p below 0.001). For the stations in winter 2023/24 p is 0.002. For the satellite column p is 0.34 in winter 2021/22 and 0.12 in winter 2023/24, so I do not call it a real difference. In summer it is the other way round: stations p = 0.63, satellite p = 0.001.
 
 - Does the link between the satellite and the stations change with the boundary layer height? I added the product of the satellite and the boundary layer height to the model. Its coefficient is −0.12 (−0.45 to 0.15) in winter 2021/22 and 0.29 (−0.07 to 0.66) in winter 2023/24. Both ranges include zero, and the sign is not the same in the two winters. So I cannot show that the link gets weaker on shallow days. What I can show is that the boundary layer height explains a large part of the station values.
-- Other ERA5 cells for the boundary layer height. With the mean of the four cells around the city the numbers are the same as with the two cells north of the city: R² 0.37 and 0.34, coefficient −0.62 and −0.31. With the value interpolated to the city centre R² is 0.30 in winter 2021/22 and the coefficient is smaller (−0.46), and in winter 2023/24 it is 0.34 and −0.27. So the sign and the size of the effect do not depend on the cells I picked.
+- Other ERA5 cells for the boundary layer height. With the mean of the four cells around the city the numbers are the same as with the two cells north of the city: R² 0.37 and 0.34, coefficient −0.62 and −0.31. With the value interpolated to the city centre R² is 0.30 in winter 2021/22 and the coefficient is smaller (−0.46), and in winter 2023/24 it is 0.34 and −0.27. The negative link between the boundary layer height and the station values stays in all three versions, but its size changes (from −0.46 to −0.65 in winter 2021/22).
 - The size of the circle around the station is checked in step 5b ([docs/05b_buffer_sensitivity.md](05b_buffer_sensitivity.md)).
 
 All of these checks are in section 11 of the notebook.
 
 ## Things to keep in mind
 
-- **A third of the change, not two thirds.** The rest comes from what is right next to the station (a road, a boiler) and from the size of a satellite pixel (about 5 km).
+- **A third of the change, not two thirds.** I did not test where the rest comes from. Possible reasons are what is right next to a station (a road, a boiler), the size of a satellite pixel (about 5 km), and the weather data being coarse.
+- **The weather is a regional proxy.** I use ERA5 cells just north of the city as a regional proxy for the weather over Almaty. I did not measure the boundary layer height above the stations.
 - **The weather is coarse.** An ERA5 cell is 28 km wide and Almaty lies on a slope between two cells. The boundary layer height in the city can be different from the one I use. Studies in other mountain areas say ERA5 gives too deep a layer in the daytime in winter, so the limits of 284 m and 398 m are only approximate. The order of the days (shallow or deep) should be more reliable. I do not have measurements to check it.
 - **The days are not spread evenly over the months.** In winter 2021/22 most shallow days are in December and there are none in January, while the deep days are more in January and February. The month is in the model as a check and does not change the result, but the plain comparison of shallow and deep days is partly mixed with the calendar.
 - **The sample is small.** About 70 days per winter, and 32 to 48 days in the shallow and deep groups. Clouds and snow remove many days, so the ranges are wide. I have two winters only.
