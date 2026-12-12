@@ -24,7 +24,7 @@ When I plotted the median value for each hour of the day in winter 2024/25, I fo
 
 - PCP #6 works normally. Its values move through the day.
 - PCP #2 sits at about 200 µg/m³ all day and never drops below 199.5. 200 µg/m³ is exactly the Kazakh one-time limit for NO₂, so this looks like a stuck or filled-in value.
-- PCP #3 sits at about 1 µg/m³ all day. That is impossible for Almaty in winter.
+- PCP #3 sits at about 1 µg/m³ all day. That is very low and almost never changes, so I take it as a broken sensor.
 
 Both PCP #2 and PCP #3 have data for almost every hour. **Complete data is not the same as good data.**
 
@@ -35,7 +35,7 @@ I checked every station-month pair, because a sensor can work for months, break,
 A month is bad if any of these rules fires. I check them in this order and record the first one that fires.
 
 1. **Fewer than 300 hours of data.** A month has 720–744 hours, so 300 is about 40%. With less, the month might only cover windy days or holidays.
-2. **Median below 5 µg/m³.** The median is the middle value: half the hours are below it, half above. I use it instead of the mean because rare spikes up to 999 pull the mean but hardly move the median. A median of 1 is impossible in a city of two million in winter. Example: PCP #3 in winter 2024/25 had a median of 0.9.
+2. **Median below 5 µg/m³.** The median is the middle value: half the hours are below it, half above. I use it instead of the mean because rare spikes up to 999 pull the mean but hardly move the median. A median of 1 that hardly moves is not believable for a city of two million in winter, so I take it as a broken sensor. Example: PCP #3 in winter 2024/25 had a median of 0.9.
 3. **Interquartile range (IQR) below 5 µg/m³.** If I sort all hours of a month, the 25th percentile has a quarter of the hours below it and the 75th has three quarters below it. The IQR is the gap between them, the width of the middle half of the data. A working sensor has an IQR of tens of µg/m³: PCP #6 went from 106 to 256 (width 150). PCP #5 went from 10.2 to 11.5 (width 1.3). Its median of 10.8 looks fine, so rule 2 misses it, but the flat line gives it away.
 4. **More than 20% of values between 199.4 and 200.6.** This catches the "stuck at 200" pattern. In practice most stuck months are already caught by rule 3, since a stuck line is also flat. Only one month was caught by this rule alone.
 
@@ -65,3 +65,7 @@ Station names like "PCP #1" exist in other cities too. When I first joined my re
 - `data/processed/qc_station_month.csv`: status of every station-month. Later I only use OK pairs.
 - `data/processed/stations_qc_2021_22.csv`: the 11 stations with coordinates and the share of good months in winter 2021/22. I will load this into QGIS for the station map.
 - `figures/01_station_qc_heatmap.png`
+
+## Data version
+
+I load the station data from a fixed version of the AirDatakz repository (commit `113235c`, 8 December 2026). The newer version only adds rows from December 2026. Everything from 2021 to 2024 is the same, so the results do not change.

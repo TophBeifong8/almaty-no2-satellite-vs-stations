@@ -32,3 +32,7 @@ Share of the day-to-day changes at the stations that each model explains. The sa
 
 **Figure 5. Satellite and stations by layer depth** (`05_scatter_by_layer.png`)
 Each dot is one station on one day. Colour shows shallow, middle or deep boundary layer. The shallow days sit higher at the stations, and the satellite value does not move with them in the same way.
+
+## About the pictures on the page
+
+The pictures in `portfolio/figures/` are copies of the ones in `figures/`, only smaller (the big maps are JPG). One is different: `station-quality.png` is the same heatmap as `01_station_qc_heatmap.png`, but with an English legend.
