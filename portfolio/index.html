@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tropospheric NO₂ over Almaty: TROPOMI and ground stations</title>
+<meta name="description" content="TROPOMI NO₂ columns compared with ground stations in Almaty, with ERA5 boundary layer height. Stations read up to 71% more NO₂ on shallow boundary layer days, the satellite column does not follow.">
+<style>
+  :root { --edge: max(5vw, calc((100vw - 1240px) / 2 + 5vw)); --ink: #1a1a1a; --muted: #55595e; --band: #f1f1f1; --line: #d9d9d9; --link: #174a73; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); line-height: 1.65; font-size: 17px; }
+  a { color: var(--link); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #e0a030; outline-offset: 3px; }
+  .top { display: flex; justify-content: flex-end; gap: 28px; padding: 22px var(--edge) 0; background: var(--band); font-size: 16px; }
+  .top a { color: var(--ink); text-decoration: none; }
+  .gh { display: inline-flex; align-items: center; gap: 8px; }
+  .top a:hover { text-decoration: underline; }
+  header { background: var(--band); padding: 36px var(--edge) 42px; border-bottom: 3px solid var(--line); }
+  header h1 { margin: 0 0 16px; font-size: clamp(26px, 3.6vw, 38px); line-height: 1.2; max-width: 1000px; }
+  header p { margin: 0; max-width: 820px; font-size: 19px; }
+  main { max-width: 1240px; margin: 0 auto; padding: 0 5vw; }
+  section { padding: 52px 0 6px; }
+  h2 { margin: 0 0 16px; font-size: 24px; line-height: 1.25; }
+  p { margin: 0 0 14px; }
+  .text { max-width: 820px; }
+  .row { display: grid; gap: 40px; align-items: center; margin-top: 10px; }
+  .row.fig-left { grid-template-columns: 3fr 2fr; }
+  .row.fig-right { grid-template-columns: 2fr 3fr; }
+  figure { margin: 0; }
+  figure a { display: block; cursor: zoom-in; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
+  figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .hint { font-size: 14px; color: var(--muted); }
+  ul { padding-left: 22px; margin: 0; }
+  li { margin: 6px 0; }
+  details { margin-top: 52px; border-top: 3px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; }
+  summary { cursor: pointer; font-size: 24px; font-weight: 700; }
+  dl { margin: 18px 0 0; max-width: 820px; }
+  dt { font-weight: 700; margin-top: 12px; }
+  dd { margin: 2px 0 0; }
+  footer { max-width: none; margin: 52px 0 40px; padding: 18px var(--edge) 0; margin-left: var(--edge); margin-right: var(--edge); padding-left: 0; padding-right: 0; border-top: 3px solid var(--line); font-size: 15px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
+  table { border-collapse: collapse; width: 100%; max-width: 820px; margin: 10px 0 6px; font-size: 15px; }
+  th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  th { font-weight: 700; border-bottom: 2px solid var(--line); }
+  @media (max-width: 900px) { .row.fig-left, .row.fig-right { grid-template-columns: 1fr; gap: 20px; } .row.fig-left > figure { order: 2; } body { font-size: 16px; } }
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Main">
+  <a class="gh" href="https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations"><svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code on GitHub</a>
+</nav>
+<header>
+  <h1>Tropospheric NO₂ over Almaty: TROPOMI and ground stations, 2021–2024</h1>
+  <p>How much of the difference between the TROPOMI NO₂ column and ground station readings in Almaty is explained by the height of the boundary layer? I used ERA5 weather to find out.</p>
+</header>
+
+<main>
+  <section id="data">
+    <h2>Study area and data</h2>
+    <div class="text">
+      <p>Almaty lies at the foot of the Ile-Alatau mountains. In winter, cold air stays under a lid, and pollution builds up near the ground.</p>
+      <p>A satellite measures NO₂ in the whole column of air above the city. A station measures the air at the ground. I wanted to know how well the two agree in winter, and how much of the difference comes from the depth of the layer where the pollution mixes.</p>
+      <p>I used 11 stations of <a href="https://www.kazhydromet.kz/">Kazhydromet</a>, collected in the <a href="https://github.com/qazybekb/AirDatakz-OpenData">AirDatakz-OpenData</a> repository. The satellite data is the <a href="https://www.tropomi.eu/">TROPOMI</a> NO₂ column of <a href="https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-5p">Sentinel-5P</a>, taken from <a href="https://earthengine.google.com/">Google Earth Engine</a>. The weather is <a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels">ERA5</a> at 08 UTC, close to the satellite overpass. Winter 2021/22 is the main case. Winter 2023/24 is a second one, and summer 2021 is a control. I made the maps in <a href="https://qgis.org/">QGIS</a>.</p>
+      <p class="hint">Click a figure to open it full size.</p>
+    </div>
+    <figure>
+      <a href="figures/cover-map.jpg" target="_blank" rel="noopener"><img src="figures/cover-map.jpg" alt="Map of the winter 2021/22 mean NO₂ column over Almaty with the city boundary and the ground stations"></a>
+      <figcaption>Mean tropospheric NO₂ column, winter 2021/22, 10¹⁵ molecules/cm². Dark blue dots: stations used. Grey dots: stations that failed my quality check. Sources: Copernicus Sentinel-5P, Kazhydromet via AirDatakz.</figcaption>
+    </figure>
+  </section>
+
+  <section id="matching">
+    <h2>Matching satellite, station and weather data</h2>
+    <div class="row fig-left">
+      <figure>
+        <a href="figures/station-quality.png" target="_blank" rel="noopener"><img src="figures/station-quality.png" alt="Heatmap of monthly data quality for 11 stations from 2021 to 2024"></a>
+        <figcaption>Monthly quality of the hourly NO₂ data at 11 stations, 2021 to 2024. Solid frames: winters, November to February. Dashed frame: summer 2021. Source: Kazhydromet via AirDatakz, my quality rules.</figcaption>
+      </figure>
+      <div>
+        <p>Many stations have months of flat or dead readings, so I checked every station month and kept only the good ones. I also dropped readings under 3 µg/m³, which look like a broken sensor.</p>
+        <p>For each station and day I took the satellite value in a 3 km circle around the station, and the station value at 08 UTC. Then I added boundary layer height, wind and temperature from ERA5.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="weather">
+    <h2>Weather data and the ERA5 grid</h2>
+    <div class="row fig-left">
+      <figure>
+        <a href="figures/era5-cells-map.png" target="_blank" rel="noopener"><img src="figures/era5-cells-map.png" alt="Map of ERA5 grid cells over the terrain of Almaty with the stations and the city boundary"></a>
+        <figcaption>ERA5 grid cells over the terrain of Almaty. Blue: the two cells I use. Orange: the first cell I tried. Numbers: mean surface pressure at 08 UTC, hPa. Sources: ERA5, Copernicus GLO-30 elevation model, Kazhydromet via AirDatakz.</figcaption>
+      </figure>
+      <div>
+        <p>One ERA5 cell is about 28 km wide, and Almaty lies on a slope between the plains and the mountains. My first cell (orange) has a mean surface pressure of 850 hPa, so the 850 hPa level was under the ground there and the inversion could not be trusted.</p>
+        <p>I use the mean of the two cells north of the city (blue), which lie on the plain at about 940 hPa. The boundary layer height in the city itself can still differ from this value.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stations">
+    <h2>Station NO₂ on shallow and deep boundary layer days</h2>
+    <div class="row fig-right">
+      <div>
+        <p>I split the days of each season into thirds by boundary layer height. In winter 2021/22 the median station reading was 71% higher on the shallowest third than on the deepest (95% range +35% to +140%). In winter 2023/24 it was 43% higher (+10% to +131%). In summer 2021 the change was +13% and not clear.</p>
+        <p>The satellite shows no steady change: −14% and +29% in the two winters, and +44% in summer.</p>
+      </div>
+      <figure>
+        <a href="figures/05_shallow_vs_deep_three_seasons.png" target="_blank" rel="noopener"><img src="figures/05_shallow_vs_deep_three_seasons.png" alt="Bar chart: change in NO₂ on shallow days compared with deep days for stations and satellite in three seasons"></a>
+        <figcaption>Change in median NO₂ on shallow days against deep days, %. Lines show the 95% range from resampling days. Sources: Kazhydromet via AirDatakz, Copernicus Sentinel-5P, ERA5.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="maps">
+    <h2>Satellite NO₂ maps on shallow and deep days</h2>
+    <div class="text">
+      <p>For winter 2021/22 I averaged the satellite column on the 40 shallowest and the 40 deepest days. Over the city the mean column is 12.8 on shallow days and 15.1 on deep days, in 10¹⁵ molecules/cm². Only 13% of the cells are higher on shallow days. The stations show the opposite.</p>
+    </div>
+
+    <figure>
+      <a href="figures/blh-comparison.jpg" target="_blank" rel="noopener"><img src="figures/blh-comparison.jpg" alt="Three maps of Almaty: mean NO₂ column on shallow days, on deep days, and their difference"></a>
+      <figcaption>Mean TROPOMI NO₂ column on shallow days (a) and deep days (b), 10¹⁵ molecules/cm², and the difference (c). Winter 2021/22, 40 days each. Gray: no valid data. Sources: Copernicus Sentinel-5P, ERA5.</figcaption>
+    </figure>
+  </section>
+
+  <section id="models">
+    <h2>Share of station change explained by boundary layer height, weather and the satellite</h2>
+    <div class="row fig-left">
+      <figure>
+        <a href="figures/04_explained_share_by_model.png" target="_blank" rel="noopener"><img src="figures/04_explained_share_by_model.png" alt="Bar chart: share of day-to-day change in station NO₂ explained by four models in three seasons"></a>
+        <figcaption>Share of day-to-day change in station NO₂ explained (R², station averages removed, logarithms). Sources: Kazhydromet via AirDatakz, Copernicus Sentinel-5P, ERA5.</figcaption>
+      </figure>
+      <div>
+        <p>In winter 2021/22 the satellite alone explains 12% of the day-to-day change at the stations. With boundary layer height it is 37%, and with wind, temperature and inversion 43%. In winter 2023/24 the numbers are 28% and 50%.</p>
+        <p>In summer nothing helps: 4% to 5%.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="circle">
+    <h2>Size of the circle around the station</h2>
+    <div class="text">
+      <p>I took the satellite value in a 3 km circle around each station. To see if this choice matters, I repeated the analysis with 1 km and 5 km. The results stay the same.</p>
+      <table>
+        <tr><th>Radius</th><th>R², satellite only<br>2021/22 | 2023/24</th><th>R², with boundary layer<br>2021/22 | 2023/24</th><th>Satellite on shallow days<br>2021/22 | 2023/24</th></tr>
+        <tr><td>1 km</td><td>0.11 | 0.25</td><td>0.40 | 0.32</td><td>−9% | +16%</td></tr>
+        <tr><td>3 km</td><td>0.12 | 0.28</td><td>0.37 | 0.34</td><td>−14% | +29%</td></tr>
+        <tr><td>5 km</td><td>0.12 | 0.27</td><td>0.37 | 0.34</td><td>−18% | +31%</td></tr>
+      </table>
+      <p class="hint">Winter 2021/22 | winter 2023/24. The ranges of the satellite change include zero for every radius. The 1 km circle has fewer days, because small circles often hold no valid pixel.</p>
+    </div>
+  </section>
+
+  <section id="limits">
+    <h2>Limits</h2>
+    <div class="row fig-right">
+      <div>
+        <p>This is a link, not a proven cause.</p>
+        <ul>
+          <li>I also tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say that it does.</li>
+          <li>I have two winters, and 8 stations that passed my quality check in winter 2021/22.</li>
+          <li>One ERA5 cell is about 28 km wide, so one boundary layer height covers the whole city.</li>
+          <li>Shallow days fall mostly in December. Adding month to the model barely changes the result.</li>
+          <li>The satellite product version changes between seasons, so I compare only within a season.</li>
+        </ul>
+      </div>
+      <figure>
+        <a href="figures/05_scatter_by_layer.png" target="_blank" rel="noopener"><img src="figures/05_scatter_by_layer.png" alt="Scatter plot of station NO₂ against satellite column coloured by boundary layer depth"></a>
+        <figcaption>Each dot is one station on one day. Both axes show the value relative to that station's own median, on a log scale (1× is typical, 2× is twice as much). Colour shows the boundary layer: shallow, middle or deep third of the days. The spread is large.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <details>
+    <summary>Glossary</summary>
+    <dl>
+      <dt>Model</dt><dd>A linear regression of the logarithm of station NO₂ on the logarithm of the satellite column, boundary layer height, wind, 2 m temperature and an inversion measure. The station mean is removed first, so R² describes day-to-day change within a station. I checked it by leaving out one station at a time, and I built the intervals by resampling days 500 times.</dd>
+      <dt>R²</dt><dd>The share of the day-to-day change that a model explains. 0 is nothing, 1 is everything.</dd>
+      <dt><a href="https://www.tropomi.eu/">TROPOMI</a></dt><dd>The instrument on the Sentinel-5P satellite. It measures the NO₂ column, the amount of NO₂ in the air from the ground up.</dd>
+      <dt>Boundary layer height</dt><dd>The depth of the lowest layer of air where pollution mixes. When it is shallow, pollution stays close to the ground.</dd>
+      <dt>Inversion</dt><dd>A layer of warm air above colder air near the ground. It acts like a lid.</dd>
+      <dt><a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels">ERA5</a></dt><dd>A weather reanalysis from Copernicus. I used it for boundary layer height, wind and temperature.</dd>
+      <dt>Shallow and deep days</dt><dd>The lowest third and the highest third of days by boundary layer height at 08 UTC, in one season.</dd>
+    </dl>
+  </details>
+</main>
+
+<footer>
+  <span>By Gaukhar Tashibayeva, 2026. <a class="gh" href="https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code and notes on GitHub</a></span>
+  <span>Data: Copernicus (Sentinel-5P, ERA5), Kazhydromet, AirDatakz, <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span>
+</footer>
+
+</body>
+</html>
