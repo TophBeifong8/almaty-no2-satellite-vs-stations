@@ -84,20 +84,6 @@
     </div>
   </section>
 
-  <section id="weather">
-    <h2>Weather data and the ERA5 grid</h2>
-    <div class="row fig-left">
-      <figure>
-        <a href="figures/era5-cells-map.png" target="_blank" rel="noopener"><img src="figures/era5-cells-map.png" alt="Map of ERA5 grid cells over the terrain of Almaty with the stations and the city boundary"></a>
-        <figcaption>ERA5 grid cells over the terrain of Almaty. Blue: the two cells I use. Orange: the first cell I tried. Numbers: mean surface pressure at 08 UTC, hPa. Sources: ERA5, Copernicus GLO-30 elevation model, Kazhydromet via AirDatakz.</figcaption>
-      </figure>
-      <div>
-        <p>One ERA5 cell is about 28 km wide, and Almaty lies on a slope between the plains and the mountains. My first cell (orange) has a mean surface pressure of 850 hPa, so the 850 hPa level was under the ground there and the inversion could not be trusted.</p>
-        <p>I use the mean of the two cells north of the city (blue), which lie on the plain at about 940 hPa. The boundary layer height in the city itself can still differ from this value.</p>
-      </div>
-    </div>
-  </section>
-
   <section id="stations">
     <h2>Station NO₂ on shallow and deep boundary layer days</h2>
     <div class="row fig-right">
@@ -160,7 +146,7 @@
         <ul>
           <li>I also tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say that it does.</li>
           <li>I have two winters, and 8 stations that passed my quality check in winter 2021/22.</li>
-          <li>One ERA5 cell is about 28 km wide, so one boundary layer height covers the whole city.</li>
+          <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city belong to the mountains. Using the four cells around the city gives the same result.</li>
           <li>Shallow days fall mostly in December. Adding month to the model barely changes the result.</li>
           <li>The satellite product version changes between seasons, so I compare only within a season.</li>
         </ul>
