@@ -11,7 +11,7 @@ Notebook: `notebooks/04_combine_and_analyse.ipynb`
 1. From the station data I kept only the months that passed my quality check in step 1.
 2. For each station and day I took the NO₂ value at 08 UTC, the hour closest to the satellite pass. As a check I also took the mean of 07, 08 and 09 UTC.
 3. I joined it with the satellite value of the same day (step 2) and the weather of the same day (step 3: boundary layer height, wind, 2 m temperature, inversion).
-4. Some stations show values close to 1 µg/m³ for many hours, which looks like a broken sensor. I dropped every station value below 3 µg/m³. This removed 1 reading in winter 2021/22, 11 in winter 2023/24 and 31 in summer 2021.
+4. Some stations show values close to 1 µg/m³ for many hours, which looks like a broken sensor. I dropped every station value below 3 µg/m³. This removed 12 readings in winter 2021/22, 12 in winter 2023/24 and 49 in summer 2021 (73 of 944).
 5. I took logarithms of NO₂, of the satellite value and of the boundary layer height. NO₂ changes by factors, not by fixed amounts, and the log makes this easier to handle.
 6. Stations are very different from each other (near a road or not, near houses with coal stoves or not). I am interested in how a station changes from day to day, so I subtracted each station's own mean first.
 7. I fitted simple linear models for each season, from only the satellite up to the satellite plus all the weather, and compared how much of the change each one explains.
@@ -75,8 +75,13 @@ I repeated the fit with other choices (model with satellite and boundary layer, 
 - With the boundary layer height from the old cell (43.25 N, 77.0 E) the fit is worse in winter 2021/22 (0.27 instead of 0.37) and the same in winter 2023/24 (0.33 instead of 0.34).
 - Without PCP #2 (the station that lies just outside the city boundary) the numbers are almost the same (0.36 and 0.34).
 - With the mean of 07–09 UTC instead of the single hour 08 UTC the numbers are almost the same (0.36 and 0.35).
-- With the month added to the model, the boundary layer coefficient in winter 2021/22 stays almost the same (−0.62 instead of −0.65).
-- Permutation test: I mixed up the labels shallow and deep between the days 5000 times and counted how often a difference as large as the real one appears by chance. For the stations in winter 2021/22 this never happened (p below 0.001). For the satellite column it happened in about 6% of the cases (p about 0.06), so I do not call it a real difference.
+- With the month added to the model, the boundary layer coefficient stays negative in both winters: −0.62 instead of −0.65 in winter 2021/22, and −0.18 instead of −0.30 in winter 2023/24. In the second winter it gets smaller, so I treat that winter with more care.
+- Permutation test: I mixed up the labels shallow and deep between the days 5000 times and counted how often a difference as large as the real one appears by chance. For the stations in winter 2021/22 this never happened (p below 0.001). For the stations in winter 2023/24 p is 0.002. For the satellite column p is 0.34 in winter 2021/22 and 0.12 in winter 2023/24, so I do not call it a real difference. In summer it is the other way round: stations p = 0.63, satellite p = 0.001.
+
+- Does the link between the satellite and the stations change with the boundary layer height? I added the product of the satellite and the boundary layer height to the model. Its coefficient is −0.12 (−0.45 to 0.15) in winter 2021/22 and 0.29 (−0.07 to 0.66) in winter 2023/24. Both ranges include zero, and the sign is not the same in the two winters. So I cannot show that the link gets weaker on shallow days. What I can show is that the boundary layer height explains a large part of the station values.
+- The size of the circle around the station is checked in step 5b ([docs/05b_buffer_sensitivity.md](05b_buffer_sensitivity.md)).
+
+All of these checks are in section 11 of the notebook.
 
 ## Things to keep in mind
 

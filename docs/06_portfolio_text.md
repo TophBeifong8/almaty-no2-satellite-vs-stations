@@ -4,7 +4,7 @@
 
 I compared NO₂ from the TROPOMI satellite with NO₂ from ground stations in Almaty at the satellite overpass time (08 UTC), and I added ERA5 weather to see what explains the difference. The satellite measures the whole air column. A station measures the air at the ground. They do not have to move together.
 
-In winter the boundary layer height is the main thing I found. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, the stations do not react to the layer height.
+My question was how much the boundary layer height explains of the mismatch between the satellite column and the stations. In winter it explains a lot of the station values. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, the stations do not react to the layer height.
 
 For one winter, the share of the station changes explained by the satellite alone was 12%. After I added boundary layer height it was 37%, and with wind, temperature and inversion it was 43%.
 
@@ -13,6 +13,7 @@ For one winter, the share of the station changes explained by the satellite alon
 - I have only two winters and 8 stations that passed my quality check in winter 2021/22 (5 to 7 in winter 2023/24).
 - ERA5 cells are about 28 km wide, and Almaty lies at the foot of the mountains, so one number per day is rough.
 - I compare seasons only within a season, because the satellite product version changes between them.
+- I tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say it does.
 - This shows a link, not a proof of cause.
 
 ## Figure captions

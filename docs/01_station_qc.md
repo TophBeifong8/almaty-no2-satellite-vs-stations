@@ -10,7 +10,7 @@ AirDatakz says its data passed quality checks. Those checks remove obvious junk,
 
 File: `almaty/no2.csv.gz` from AirDatakz-OpenData. One row is one station for one hour.
 
-- `datetime_utc`: start of the hour in UTC. Almaty is UTC+5, so 08:00 UTC is 13:00 local time.
+- `datetime_utc`: start of the hour in UTC. Almaty was on UTC+6 until 1 March 2024 and on UTC+5 after that, so 08:00 UTC is 14:00 local time in all my seasons.
 - `station_id`, `station_name`: the station.
 - `value_ugm3`: NO₂ in µg/m³. Kazhydromet reports mg/m³ and AirDatakz multiplies by 1000.
 
@@ -52,7 +52,7 @@ A sensor that works but is badly calibrated, for example one that reads twice to
 - 317 good months, 228 flat or dead, 50 with too little data, 1 stuck at 200.
 - Good stations per winter month (Nov–Feb): 8 in every month of 2021/22, 2–7 in 2023/24, 1–3 in 2024/25.
 
-So my main season is **winter 2021/22**, with 2023/24 as a second check. A side bonus: TROPOMI data up to July 2022 come from one consistent reprocessing (version 2.4), which makes 2021/22 even better.
+So my main season is **winter 2021/22**, with 2023/24 as a second check. A side bonus: a consistent reprocessed TROPOMI record (version 2.4) exists up to July 2022 at the Copernicus Data Space, so 2021/22 could be redone with it later. In this project I use the original versions from Earth Engine (see step 2).
 
 ![Station quality heatmap](../figures/01_station_qc_heatmap.png)
 

@@ -4,7 +4,7 @@
 
 I took the satellite NO₂ value above each station for every day the satellite could see it.
 
-- Satellite: TROPOMI on Sentinel-5P. It passes over Almaty once a day, around 07–08 UTC (12–13 local time).
+- Satellite: TROPOMI on Sentinel-5P. It passes over Almaty once a day, around 08:20 UTC (14:20 local time in my seasons, Almaty was on UTC+6 until 1 March 2024).
 - What it measures: the tropospheric NO₂ column, the total amount of NO₂ between the ground and about 10 km. It is not the same as the concentration at the ground, which is exactly what this project is about.
 - Data: the Google Earth Engine collection `COPERNICUS/S5P/OFFL/L3_NO2`. Earth Engine has already removed pixels with qa_value below 0.75 (clouds, snow, bad retrievals).
 - Seasons: winter 2021/22 (main), winter 2023/24 (second check), summer 2021 (control).
