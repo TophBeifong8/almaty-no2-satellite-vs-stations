@@ -127,14 +127,14 @@
   <section id="circle">
     <h2>Size of the circle around the station</h2>
     <div class="text">
-      <p>I took the satellite value in a 3 km circle around each station. To see if this choice matters, I repeated the analysis with 1 km and 5 km. The results stay the same.</p>
+      <p>I took the satellite value in a 3 km circle around each station. To see if this choice matters, I repeated the analysis with 1 km and 5 km. The results hardly change.</p>
       <table>
         <tr><th>Radius</th><th>R², satellite only<br>2021/22 | 2023/24</th><th>R², with boundary layer<br>2021/22 | 2023/24</th><th>Satellite on shallow days<br>2021/22 | 2023/24</th></tr>
         <tr><td>1 km</td><td>0.11 | 0.25</td><td>0.40 | 0.32</td><td>−9% | +16%</td></tr>
-        <tr><td>3 km</td><td>0.12 | 0.28</td><td>0.37 | 0.34</td><td>−14% | +29%</td></tr>
-        <tr><td>5 km</td><td>0.12 | 0.27</td><td>0.37 | 0.34</td><td>−18% | +31%</td></tr>
+        <tr><td>3 km</td><td>0.11 | 0.25</td><td>0.40 | 0.32</td><td>−8% | +20%</td></tr>
+        <tr><td>5 km</td><td>0.10 | 0.25</td><td>0.39 | 0.32</td><td>−12% | +17%</td></tr>
       </table>
-      <p class="hint">Winter 2021/22 | winter 2023/24. The ranges of the satellite change include zero for every radius. The 1 km circle has fewer days, because small circles often hold no valid pixel.</p>
+      <p class="hint">Winter 2021/22 | winter 2023/24. The ranges of the satellite change include zero for every radius. All radii use the same station-days (254 and 196), the ones that have a valid satellite value for all three circles.</p>
     </div>
   </section>
 
@@ -146,7 +146,7 @@
         <ul>
           <li>I also tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say that it does.</li>
           <li>I have two winters, and 8 stations that passed my quality check in winter 2021/22.</li>
-          <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city belong to the mountains. Using the four cells around the city gives the same result.</li>
+          <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city belong to the mountains. Using the four cells around the city gives a similar result. They are a regional proxy, not a measurement above each station.</li>
           <li>Shallow days fall mostly in December. Adding month to the model barely changes the result.</li>
           <li>The satellite product version changes between seasons, so I compare only within a season.</li>
         </ul>
