@@ -35,4 +35,4 @@ Each dot is one station on one day. Colour shows shallow, middle or deep boundar
 
 ## About the pictures on the page
 
-The pictures in `portfolio/figures/` are copies of the ones in `figures/`, only smaller (the big maps are JPG). One is different: `station-quality.png` is the same heatmap as `01_station_qc_heatmap.png`, but with an English legend.
+The pictures in `portfolio/figures/` are copies of the ones in `figures/`, only smaller (the big maps are JPG).
