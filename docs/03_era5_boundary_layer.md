@@ -63,14 +63,14 @@ Results (cells north of the city, 92 / 120 / 91 days):
 | Winter 2021/22 | 3.4 | 2.7 | 26% |
 | Winter 2023/24 | 0.7 | 0.2 | 44% |
 
-In summer the air 300 m up is always colder than the air at the ground, so there is no inversion at all. That is what I expect. In winter, one day in four to one day in two has an inversion at 08 UTC (13–14 local time, in the middle of the day).
+In summer the air 300 m up is always colder than the air at the ground, so there is no inversion at all. That is what I expect. In winter, one day in four to one day in two has an inversion at 08 UTC (14:00 local time, in the middle of the day).
 
 ## Things to keep in mind
 
 - **ERA5 is coarse.** One cell is 28 km. Almaty sits on a slope, so the weather in a cell is not exactly the weather in the city.
 - **BLH may be biased.** Studies in other mountain areas found that ERA5 overestimates the daytime mixed layer in winter, for example [Wei et al. 2025](https://www.mdpi.com/2072-4292/17/3/393) on the Mongolian Plateau. I have no measurements of BLH in Almaty to check it.
-- **Local time.** 08 UTC is 14:00 in winter 2021/22 (UTC+6) and 13:00 in winter 2023/24 (UTC+5 from March 2024). A low BLH at that hour means a really stable winter day.
-- **Data limit.** The Climate Data Store refuses requests that are too big, and many small requests make a long queue. I downloaded the data in a few big requests and the temperature levels in three small ones (one per season), and waited for the queue.
+- **Local time.** 08 UTC is 14:00 local time in all three seasons, because Almaty was on UTC+6 until 1 March 2024. A low BLH at that hour means a really stable winter day.
+- **Data limit.** The Climate Data Store refuses requests that are too big, and many small requests make a long queue. I downloaded the data in a few big requests and the temperature levels in three small ones (one per season), and waited for the queue. The notebook sends the requests itself and writes the request ids to `data/raw/era5/request_ids.json`, so it can be run again from the start.
 - **Inversion height.** I use 35 hPa above the ground, which is about 300 m. A different step (for example 20 or 50 hPa) would change the numbers a little. I did not test it.
 
 ## Output files
@@ -79,3 +79,4 @@ In summer the air 300 m up is always colder than the air at the ground, so there
 - `data/processed/era5_inversion_08utc.csv`: one row per day with the inversion value (temperature 300 m above the ground minus temperature at 2 m).
 - `data/processed/era5_almaty_08utc.csv`: the same variables for the old cell (43.25 N, 77.0 E). I only keep it as a check. Its T850 and inversion columns are wrong (see above), do not use them.
 - `figures/03_blh_by_season.png`: boxplot of BLH by season.
+- `figures/03_era5_cells_map.png`: the ERA5 cells over the terrain of Almaty, with the cells I use and the first cell I tried.
