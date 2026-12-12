@@ -11,3 +11,5 @@ dependencies:
   - cdsapi
   - xarray
   - netcdf4
+  - geopandas
+  - rasterio
