@@ -1,0 +1,597 @@
+station_id,station_name,month,status,season
+kgmt_25,PCP #2,2021-01,OK,2020/21
+kgmt_25,PCP #2,2021-02,flat / dead,2020/21
+kgmt_25,PCP #2,2021-03,OK,2020/21
+kgmt_25,PCP #2,2021-04,OK,2020/21
+kgmt_25,PCP #2,2021-05,OK,2020/21
+kgmt_25,PCP #2,2021-06,OK,2020/21
+kgmt_25,PCP #2,2021-07,OK,2020/21
+kgmt_25,PCP #2,2021-08,OK,2020/21
+kgmt_25,PCP #2,2021-09,OK,2020/21
+kgmt_25,PCP #2,2021-10,OK,2020/21
+kgmt_25,PCP #2,2021-11,OK,2021/22
+kgmt_25,PCP #2,2021-12,OK,2021/22
+kgmt_25,PCP #2,2022-01,OK,2021/22
+kgmt_25,PCP #2,2022-02,OK,2021/22
+kgmt_25,PCP #2,2022-03,OK,2021/22
+kgmt_25,PCP #2,2022-04,too little data,2021/22
+kgmt_25,PCP #2,2024-10,too little data,2023/24
+kgmt_25,PCP #2,2024-11,OK,2024/25
+kgmt_25,PCP #2,2024-12,flat / dead,2024/25
+kgmt_25,PCP #2,2025-01,flat / dead,2024/25
+kgmt_25,PCP #2,2025-02,stuck at 200,2024/25
+kgmt_25,PCP #2,2025-03,OK,2024/25
+kgmt_25,PCP #2,2025-04,flat / dead,2024/25
+kgmt_25,PCP #2,2025-05,flat / dead,2024/25
+kgmt_25,PCP #2,2025-06,flat / dead,2024/25
+kgmt_25,PCP #2,2025-07,flat / dead,2024/25
+kgmt_25,PCP #2,2025-08,flat / dead,2024/25
+kgmt_26,PCP #29,2021-01,OK,2020/21
+kgmt_26,PCP #29,2021-02,OK,2020/21
+kgmt_26,PCP #29,2021-03,too little data,2020/21
+kgmt_26,PCP #29,2021-04,too little data,2020/21
+kgmt_26,PCP #29,2021-05,OK,2020/21
+kgmt_26,PCP #29,2021-06,OK,2020/21
+kgmt_26,PCP #29,2021-07,OK,2020/21
+kgmt_26,PCP #29,2021-08,too little data,2020/21
+kgmt_26,PCP #29,2021-09,OK,2020/21
+kgmt_26,PCP #29,2021-10,OK,2020/21
+kgmt_26,PCP #29,2021-11,OK,2021/22
+kgmt_26,PCP #29,2021-12,OK,2021/22
+kgmt_26,PCP #29,2022-01,OK,2021/22
+kgmt_26,PCP #29,2022-02,OK,2021/22
+kgmt_26,PCP #29,2022-03,OK,2021/22
+kgmt_26,PCP #29,2022-04,OK,2021/22
+kgmt_26,PCP #29,2022-05,flat / dead,2021/22
+kgmt_26,PCP #29,2022-06,flat / dead,2021/22
+kgmt_26,PCP #29,2022-07,flat / dead,2021/22
+kgmt_26,PCP #29,2022-08,OK,2021/22
+kgmt_26,PCP #29,2022-09,too little data,2021/22
+kgmt_26,PCP #29,2022-10,too little data,2021/22
+kgmt_26,PCP #29,2022-11,OK,2022/23
+kgmt_26,PCP #29,2022-12,too little data,2022/23
+kgmt_26,PCP #29,2023-01,OK,2022/23
+kgmt_26,PCP #29,2023-02,OK,2022/23
+kgmt_26,PCP #29,2023-03,OK,2022/23
+kgmt_26,PCP #29,2023-04,too little data,2022/23
+kgmt_26,PCP #29,2023-05,OK,2022/23
+kgmt_26,PCP #29,2023-06,OK,2022/23
+kgmt_26,PCP #29,2023-07,OK,2022/23
+kgmt_26,PCP #29,2023-08,OK,2022/23
+kgmt_26,PCP #29,2023-09,OK,2022/23
+kgmt_26,PCP #29,2023-10,OK,2022/23
+kgmt_26,PCP #29,2023-11,too little data,2023/24
+kgmt_26,PCP #29,2023-12,OK,2023/24
+kgmt_26,PCP #29,2024-01,OK,2023/24
+kgmt_26,PCP #29,2024-02,OK,2023/24
+kgmt_26,PCP #29,2024-03,OK,2023/24
+kgmt_26,PCP #29,2024-04,OK,2023/24
+kgmt_26,PCP #29,2024-05,OK,2023/24
+kgmt_26,PCP #29,2024-06,too little data,2023/24
+kgmt_26,PCP #29,2025-02,too little data,2024/25
+kgmt_26,PCP #29,2025-03,OK,2024/25
+kgmt_26,PCP #29,2025-04,OK,2024/25
+kgmt_26,PCP #29,2025-05,OK,2024/25
+kgmt_26,PCP #29,2025-06,OK,2024/25
+kgmt_26,PCP #29,2025-07,OK,2024/25
+kgmt_26,PCP #29,2025-08,OK,2024/25
+kgmt_26,PCP #29,2025-09,OK,2024/25
+kgmt_26,PCP #29,2025-10,OK,2024/25
+kgmt_26,PCP #29,2025-11,too little data,2025/26
+kgmt_26,PCP #29,2025-12,OK,2025/26
+kgmt_26,PCP #29,2026-03,OK,2025/26
+kgmt_26,PCP #29,2026-04,OK,2025/26
+kgmt_26,PCP #29,2026-10,OK,2025/26
+kgmt_26,PCP #29,2026-11,OK,2026/27
+kgmt_26,PCP #29,2026-12,too little data,2026/27
+kgmt_27,PCP #31,2021-01,OK,2020/21
+kgmt_27,PCP #31,2021-02,OK,2020/21
+kgmt_27,PCP #31,2021-03,OK,2020/21
+kgmt_27,PCP #31,2021-04,OK,2020/21
+kgmt_27,PCP #31,2021-05,OK,2020/21
+kgmt_27,PCP #31,2021-06,OK,2020/21
+kgmt_27,PCP #31,2021-07,OK,2020/21
+kgmt_27,PCP #31,2021-08,OK,2020/21
+kgmt_27,PCP #31,2021-09,OK,2020/21
+kgmt_27,PCP #31,2021-10,OK,2020/21
+kgmt_27,PCP #31,2021-11,OK,2021/22
+kgmt_27,PCP #31,2021-12,OK,2021/22
+kgmt_27,PCP #31,2022-01,OK,2021/22
+kgmt_27,PCP #31,2022-02,OK,2021/22
+kgmt_27,PCP #31,2022-03,OK,2021/22
+kgmt_27,PCP #31,2022-04,OK,2021/22
+kgmt_27,PCP #31,2022-05,OK,2021/22
+kgmt_27,PCP #31,2022-06,OK,2021/22
+kgmt_27,PCP #31,2022-07,OK,2021/22
+kgmt_27,PCP #31,2022-08,OK,2021/22
+kgmt_27,PCP #31,2022-09,OK,2021/22
+kgmt_27,PCP #31,2022-10,OK,2021/22
+kgmt_27,PCP #31,2022-11,OK,2022/23
+kgmt_27,PCP #31,2022-12,OK,2022/23
+kgmt_27,PCP #31,2023-01,OK,2022/23
+kgmt_27,PCP #31,2023-02,OK,2022/23
+kgmt_27,PCP #31,2023-03,OK,2022/23
+kgmt_27,PCP #31,2023-04,OK,2022/23
+kgmt_27,PCP #31,2023-05,OK,2022/23
+kgmt_27,PCP #31,2023-06,OK,2022/23
+kgmt_27,PCP #31,2023-07,OK,2022/23
+kgmt_27,PCP #31,2023-08,OK,2022/23
+kgmt_27,PCP #31,2023-09,OK,2022/23
+kgmt_27,PCP #31,2023-10,OK,2022/23
+kgmt_27,PCP #31,2023-11,OK,2023/24
+kgmt_27,PCP #31,2023-12,OK,2023/24
+kgmt_27,PCP #31,2024-01,OK,2023/24
+kgmt_27,PCP #31,2024-02,OK,2023/24
+kgmt_27,PCP #31,2024-03,OK,2023/24
+kgmt_27,PCP #31,2024-04,OK,2023/24
+kgmt_27,PCP #31,2024-05,OK,2023/24
+kgmt_27,PCP #31,2024-06,too little data,2023/24
+kgmt_27,PCP #31,2024-08,OK,2023/24
+kgmt_27,PCP #31,2024-09,OK,2023/24
+kgmt_27,PCP #31,2024-10,flat / dead,2023/24
+kgmt_27,PCP #31,2024-11,flat / dead,2024/25
+kgmt_27,PCP #31,2024-12,flat / dead,2024/25
+kgmt_27,PCP #31,2025-01,flat / dead,2024/25
+kgmt_27,PCP #31,2025-02,flat / dead,2024/25
+kgmt_27,PCP #31,2025-03,flat / dead,2024/25
+kgmt_27,PCP #31,2025-04,flat / dead,2024/25
+kgmt_27,PCP #31,2025-05,flat / dead,2024/25
+kgmt_27,PCP #31,2025-06,flat / dead,2024/25
+kgmt_27,PCP #31,2025-07,flat / dead,2024/25
+kgmt_27,PCP #31,2025-08,flat / dead,2024/25
+kgmt_27,PCP #31,2025-09,flat / dead,2024/25
+kgmt_27,PCP #31,2025-10,flat / dead,2024/25
+kgmt_27,PCP #31,2025-11,flat / dead,2025/26
+kgmt_27,PCP #31,2025-12,flat / dead,2025/26
+kgmt_27,PCP #31,2026-03,flat / dead,2025/26
+kgmt_27,PCP #31,2026-04,flat / dead,2025/26
+kgmt_28,PCP #30,2021-01,flat / dead,2020/21
+kgmt_28,PCP #30,2021-02,flat / dead,2020/21
+kgmt_28,PCP #30,2021-03,flat / dead,2020/21
+kgmt_28,PCP #30,2021-04,flat / dead,2020/21
+kgmt_28,PCP #30,2021-05,flat / dead,2020/21
+kgmt_28,PCP #30,2021-06,flat / dead,2020/21
+kgmt_28,PCP #30,2021-07,flat / dead,2020/21
+kgmt_28,PCP #30,2021-08,flat / dead,2020/21
+kgmt_28,PCP #30,2021-09,too little data,2020/21
+kgmt_28,PCP #30,2022-02,flat / dead,2021/22
+kgmt_28,PCP #30,2022-03,flat / dead,2021/22
+kgmt_28,PCP #30,2022-04,flat / dead,2021/22
+kgmt_28,PCP #30,2022-05,flat / dead,2021/22
+kgmt_28,PCP #30,2022-06,too little data,2021/22
+kgmt_28,PCP #30,2022-07,flat / dead,2021/22
+kgmt_28,PCP #30,2022-08,OK,2021/22
+kgmt_28,PCP #30,2022-09,OK,2021/22
+kgmt_28,PCP #30,2022-10,OK,2021/22
+kgmt_28,PCP #30,2022-11,OK,2022/23
+kgmt_28,PCP #30,2022-12,too little data,2022/23
+kgmt_28,PCP #30,2023-01,too little data,2022/23
+kgmt_28,PCP #30,2023-02,too little data,2022/23
+kgmt_28,PCP #30,2023-05,too little data,2022/23
+kgmt_28,PCP #30,2023-06,OK,2022/23
+kgmt_28,PCP #30,2023-07,OK,2022/23
+kgmt_28,PCP #30,2023-08,OK,2022/23
+kgmt_28,PCP #30,2023-09,OK,2022/23
+kgmt_28,PCP #30,2023-10,OK,2022/23
+kgmt_28,PCP #30,2023-11,flat / dead,2023/24
+kgmt_28,PCP #30,2023-12,OK,2023/24
+kgmt_28,PCP #30,2024-01,OK,2023/24
+kgmt_28,PCP #30,2024-02,OK,2023/24
+kgmt_28,PCP #30,2024-03,too little data,2023/24
+kgmt_28,PCP #30,2024-04,too little data,2023/24
+kgmt_28,PCP #30,2024-05,too little data,2023/24
+kgmt_28,PCP #30,2024-06,too little data,2023/24
+kgmt_28,PCP #30,2024-08,OK,2023/24
+kgmt_28,PCP #30,2024-09,OK,2023/24
+kgmt_28,PCP #30,2024-10,OK,2023/24
+kgmt_28,PCP #30,2024-11,flat / dead,2024/25
+kgmt_28,PCP #30,2024-12,flat / dead,2024/25
+kgmt_28,PCP #30,2025-01,OK,2024/25
+kgmt_28,PCP #30,2025-02,OK,2024/25
+kgmt_28,PCP #30,2025-03,OK,2024/25
+kgmt_28,PCP #30,2025-04,OK,2024/25
+kgmt_28,PCP #30,2025-05,OK,2024/25
+kgmt_28,PCP #30,2025-06,flat / dead,2024/25
+kgmt_28,PCP #30,2025-07,flat / dead,2024/25
+kgmt_28,PCP #30,2025-08,OK,2024/25
+kgmt_28,PCP #30,2025-09,OK,2024/25
+kgmt_28,PCP #30,2025-10,OK,2024/25
+kgmt_28,PCP #30,2025-11,OK,2025/26
+kgmt_28,PCP #30,2025-12,too little data,2025/26
+kgmt_55,PCP #27,2021-01,OK,2020/21
+kgmt_55,PCP #27,2021-02,OK,2020/21
+kgmt_55,PCP #27,2021-03,OK,2020/21
+kgmt_55,PCP #27,2021-04,OK,2020/21
+kgmt_55,PCP #27,2021-05,OK,2020/21
+kgmt_55,PCP #27,2021-06,OK,2020/21
+kgmt_55,PCP #27,2021-07,OK,2020/21
+kgmt_55,PCP #27,2021-08,OK,2020/21
+kgmt_55,PCP #27,2021-10,OK,2020/21
+kgmt_55,PCP #27,2021-11,OK,2021/22
+kgmt_55,PCP #27,2021-12,OK,2021/22
+kgmt_55,PCP #27,2022-01,OK,2021/22
+kgmt_55,PCP #27,2022-02,OK,2021/22
+kgmt_55,PCP #27,2022-03,OK,2021/22
+kgmt_55,PCP #27,2022-04,OK,2021/22
+kgmt_55,PCP #27,2022-05,flat / dead,2021/22
+kgmt_55,PCP #27,2022-06,flat / dead,2021/22
+kgmt_55,PCP #27,2022-07,OK,2021/22
+kgmt_55,PCP #27,2022-08,OK,2021/22
+kgmt_55,PCP #27,2022-09,OK,2021/22
+kgmt_55,PCP #27,2022-10,OK,2021/22
+kgmt_55,PCP #27,2022-11,OK,2022/23
+kgmt_55,PCP #27,2022-12,flat / dead,2022/23
+kgmt_55,PCP #27,2023-01,flat / dead,2022/23
+kgmt_55,PCP #27,2023-02,flat / dead,2022/23
+kgmt_55,PCP #27,2023-03,flat / dead,2022/23
+kgmt_55,PCP #27,2023-04,flat / dead,2022/23
+kgmt_55,PCP #27,2023-05,flat / dead,2022/23
+kgmt_55,PCP #27,2023-06,flat / dead,2022/23
+kgmt_55,PCP #27,2023-07,OK,2022/23
+kgmt_55,PCP #27,2023-08,OK,2022/23
+kgmt_55,PCP #27,2023-09,OK,2022/23
+kgmt_55,PCP #27,2023-10,OK,2022/23
+kgmt_55,PCP #27,2023-11,flat / dead,2023/24
+kgmt_55,PCP #27,2023-12,OK,2023/24
+kgmt_55,PCP #27,2024-01,flat / dead,2023/24
+kgmt_55,PCP #27,2024-02,OK,2023/24
+kgmt_55,PCP #27,2024-03,OK,2023/24
+kgmt_55,PCP #27,2024-04,OK,2023/24
+kgmt_55,PCP #27,2024-05,flat / dead,2023/24
+kgmt_55,PCP #27,2024-06,too little data,2023/24
+kgmt_55,PCP #27,2026-03,flat / dead,2025/26
+kgmt_55,PCP #27,2026-04,flat / dead,2025/26
+kgmt_56,PCP #1,2021-01,OK,2020/21
+kgmt_56,PCP #1,2021-03,OK,2020/21
+kgmt_56,PCP #1,2021-04,OK,2020/21
+kgmt_56,PCP #1,2021-05,OK,2020/21
+kgmt_56,PCP #1,2021-06,OK,2020/21
+kgmt_56,PCP #1,2021-08,OK,2020/21
+kgmt_56,PCP #1,2021-09,OK,2020/21
+kgmt_56,PCP #1,2021-10,OK,2020/21
+kgmt_56,PCP #1,2021-11,OK,2021/22
+kgmt_56,PCP #1,2021-12,OK,2021/22
+kgmt_56,PCP #1,2022-01,OK,2021/22
+kgmt_56,PCP #1,2022-02,OK,2021/22
+kgmt_56,PCP #1,2022-03,OK,2021/22
+kgmt_56,PCP #1,2022-04,OK,2021/22
+kgmt_56,PCP #1,2022-05,OK,2021/22
+kgmt_56,PCP #1,2022-06,OK,2021/22
+kgmt_56,PCP #1,2022-07,OK,2021/22
+kgmt_56,PCP #1,2022-08,OK,2021/22
+kgmt_56,PCP #1,2022-09,OK,2021/22
+kgmt_56,PCP #1,2022-10,OK,2021/22
+kgmt_56,PCP #1,2022-11,OK,2022/23
+kgmt_56,PCP #1,2022-12,flat / dead,2022/23
+kgmt_56,PCP #1,2023-01,flat / dead,2022/23
+kgmt_56,PCP #1,2023-02,flat / dead,2022/23
+kgmt_56,PCP #1,2023-03,flat / dead,2022/23
+kgmt_56,PCP #1,2023-04,OK,2022/23
+kgmt_56,PCP #1,2023-05,flat / dead,2022/23
+kgmt_56,PCP #1,2023-06,OK,2022/23
+kgmt_56,PCP #1,2023-07,OK,2022/23
+kgmt_56,PCP #1,2023-08,OK,2022/23
+kgmt_56,PCP #1,2023-09,OK,2022/23
+kgmt_56,PCP #1,2023-10,OK,2022/23
+kgmt_56,PCP #1,2023-11,flat / dead,2023/24
+kgmt_56,PCP #1,2023-12,OK,2023/24
+kgmt_56,PCP #1,2024-01,flat / dead,2023/24
+kgmt_56,PCP #1,2024-02,OK,2023/24
+kgmt_56,PCP #1,2024-03,OK,2023/24
+kgmt_56,PCP #1,2024-04,OK,2023/24
+kgmt_56,PCP #1,2024-05,OK,2023/24
+kgmt_56,PCP #1,2024-06,too little data,2023/24
+kgmt_56,PCP #1,2024-08,too little data,2023/24
+kgmt_56,PCP #1,2024-09,flat / dead,2023/24
+kgmt_56,PCP #1,2024-10,OK,2023/24
+kgmt_56,PCP #1,2024-11,flat / dead,2024/25
+kgmt_56,PCP #1,2024-12,flat / dead,2024/25
+kgmt_56,PCP #1,2025-01,flat / dead,2024/25
+kgmt_56,PCP #1,2025-02,flat / dead,2024/25
+kgmt_56,PCP #1,2025-03,flat / dead,2024/25
+kgmt_56,PCP #1,2025-04,flat / dead,2024/25
+kgmt_56,PCP #1,2025-05,flat / dead,2024/25
+kgmt_56,PCP #1,2025-06,flat / dead,2024/25
+kgmt_56,PCP #1,2025-07,flat / dead,2024/25
+kgmt_56,PCP #1,2025-08,too little data,2024/25
+kgmt_56,PCP #1,2025-09,flat / dead,2024/25
+kgmt_56,PCP #1,2025-10,flat / dead,2024/25
+kgmt_56,PCP #1,2025-11,flat / dead,2025/26
+kgmt_56,PCP #1,2025-12,flat / dead,2025/26
+kgmt_56,PCP #1,2026-03,flat / dead,2025/26
+kgmt_56,PCP #1,2026-04,flat / dead,2025/26
+kgmt_56,PCP #1,2026-10,flat / dead,2025/26
+kgmt_56,PCP #1,2026-11,flat / dead,2026/27
+kgmt_56,PCP #1,2026-12,too little data,2026/27
+kgmt_57,PCP #4,2021-01,OK,2020/21
+kgmt_57,PCP #4,2021-02,OK,2020/21
+kgmt_57,PCP #4,2021-03,OK,2020/21
+kgmt_57,PCP #4,2021-04,OK,2020/21
+kgmt_57,PCP #4,2021-05,OK,2020/21
+kgmt_57,PCP #4,2021-06,OK,2020/21
+kgmt_57,PCP #4,2021-07,too little data,2020/21
+kgmt_57,PCP #4,2021-08,OK,2020/21
+kgmt_57,PCP #4,2021-09,OK,2020/21
+kgmt_57,PCP #4,2021-10,OK,2020/21
+kgmt_57,PCP #4,2021-11,OK,2021/22
+kgmt_57,PCP #4,2021-12,OK,2021/22
+kgmt_57,PCP #4,2022-01,OK,2021/22
+kgmt_57,PCP #4,2022-02,OK,2021/22
+kgmt_57,PCP #4,2022-03,OK,2021/22
+kgmt_57,PCP #4,2022-04,OK,2021/22
+kgmt_57,PCP #4,2022-05,OK,2021/22
+kgmt_57,PCP #4,2022-06,flat / dead,2021/22
+kgmt_57,PCP #4,2022-07,OK,2021/22
+kgmt_57,PCP #4,2022-08,OK,2021/22
+kgmt_57,PCP #4,2022-09,flat / dead,2021/22
+kgmt_57,PCP #4,2022-10,flat / dead,2021/22
+kgmt_57,PCP #4,2022-11,flat / dead,2022/23
+kgmt_57,PCP #4,2022-12,flat / dead,2022/23
+kgmt_57,PCP #4,2023-01,flat / dead,2022/23
+kgmt_57,PCP #4,2023-02,OK,2022/23
+kgmt_57,PCP #4,2023-03,flat / dead,2022/23
+kgmt_57,PCP #4,2023-04,flat / dead,2022/23
+kgmt_57,PCP #4,2023-05,flat / dead,2022/23
+kgmt_57,PCP #4,2023-06,flat / dead,2022/23
+kgmt_57,PCP #4,2023-07,flat / dead,2022/23
+kgmt_57,PCP #4,2023-08,OK,2022/23
+kgmt_57,PCP #4,2023-09,OK,2022/23
+kgmt_57,PCP #4,2023-10,flat / dead,2022/23
+kgmt_57,PCP #4,2023-11,too little data,2023/24
+kgmt_57,PCP #4,2023-12,flat / dead,2023/24
+kgmt_57,PCP #4,2024-01,flat / dead,2023/24
+kgmt_57,PCP #4,2024-02,flat / dead,2023/24
+kgmt_57,PCP #4,2024-03,flat / dead,2023/24
+kgmt_57,PCP #4,2024-04,flat / dead,2023/24
+kgmt_57,PCP #4,2024-05,flat / dead,2023/24
+kgmt_57,PCP #4,2024-06,too little data,2023/24
+kgmt_57,PCP #4,2024-08,too little data,2023/24
+kgmt_57,PCP #4,2024-09,flat / dead,2023/24
+kgmt_57,PCP #4,2024-10,flat / dead,2023/24
+kgmt_57,PCP #4,2024-11,flat / dead,2024/25
+kgmt_57,PCP #4,2024-12,flat / dead,2024/25
+kgmt_57,PCP #4,2025-01,flat / dead,2024/25
+kgmt_57,PCP #4,2025-02,flat / dead,2024/25
+kgmt_57,PCP #4,2025-03,flat / dead,2024/25
+kgmt_57,PCP #4,2025-04,flat / dead,2024/25
+kgmt_57,PCP #4,2025-05,flat / dead,2024/25
+kgmt_57,PCP #4,2025-06,flat / dead,2024/25
+kgmt_57,PCP #4,2025-07,flat / dead,2024/25
+kgmt_57,PCP #4,2025-08,flat / dead,2024/25
+kgmt_57,PCP #4,2025-09,flat / dead,2024/25
+kgmt_57,PCP #4,2025-10,flat / dead,2024/25
+kgmt_57,PCP #4,2025-11,flat / dead,2025/26
+kgmt_57,PCP #4,2025-12,flat / dead,2025/26
+kgmt_58,PCP #3,2021-01,flat / dead,2020/21
+kgmt_58,PCP #3,2021-02,flat / dead,2020/21
+kgmt_58,PCP #3,2021-03,flat / dead,2020/21
+kgmt_58,PCP #3,2021-04,too little data,2020/21
+kgmt_58,PCP #3,2021-05,flat / dead,2020/21
+kgmt_58,PCP #3,2021-06,too little data,2020/21
+kgmt_58,PCP #3,2021-07,flat / dead,2020/21
+kgmt_58,PCP #3,2021-08,flat / dead,2020/21
+kgmt_58,PCP #3,2021-09,flat / dead,2020/21
+kgmt_58,PCP #3,2021-10,flat / dead,2020/21
+kgmt_58,PCP #3,2021-11,flat / dead,2021/22
+kgmt_58,PCP #3,2021-12,flat / dead,2021/22
+kgmt_58,PCP #3,2022-01,flat / dead,2021/22
+kgmt_58,PCP #3,2022-02,flat / dead,2021/22
+kgmt_58,PCP #3,2022-03,flat / dead,2021/22
+kgmt_58,PCP #3,2022-04,flat / dead,2021/22
+kgmt_58,PCP #3,2022-05,flat / dead,2021/22
+kgmt_58,PCP #3,2022-06,flat / dead,2021/22
+kgmt_58,PCP #3,2022-07,flat / dead,2021/22
+kgmt_58,PCP #3,2022-08,flat / dead,2021/22
+kgmt_58,PCP #3,2022-09,flat / dead,2021/22
+kgmt_58,PCP #3,2022-10,too little data,2021/22
+kgmt_58,PCP #3,2022-11,flat / dead,2022/23
+kgmt_58,PCP #3,2022-12,flat / dead,2022/23
+kgmt_58,PCP #3,2023-01,flat / dead,2022/23
+kgmt_58,PCP #3,2023-02,flat / dead,2022/23
+kgmt_58,PCP #3,2023-03,flat / dead,2022/23
+kgmt_58,PCP #3,2023-04,flat / dead,2022/23
+kgmt_58,PCP #3,2023-05,flat / dead,2022/23
+kgmt_58,PCP #3,2023-06,flat / dead,2022/23
+kgmt_58,PCP #3,2023-07,flat / dead,2022/23
+kgmt_58,PCP #3,2023-08,flat / dead,2022/23
+kgmt_58,PCP #3,2023-09,too little data,2022/23
+kgmt_58,PCP #3,2023-10,flat / dead,2022/23
+kgmt_58,PCP #3,2023-11,flat / dead,2023/24
+kgmt_58,PCP #3,2023-12,flat / dead,2023/24
+kgmt_58,PCP #3,2024-01,flat / dead,2023/24
+kgmt_58,PCP #3,2024-02,flat / dead,2023/24
+kgmt_58,PCP #3,2024-03,flat / dead,2023/24
+kgmt_58,PCP #3,2024-04,flat / dead,2023/24
+kgmt_58,PCP #3,2024-05,flat / dead,2023/24
+kgmt_58,PCP #3,2024-06,too little data,2023/24
+kgmt_58,PCP #3,2024-08,flat / dead,2023/24
+kgmt_58,PCP #3,2024-09,flat / dead,2023/24
+kgmt_58,PCP #3,2024-10,flat / dead,2023/24
+kgmt_58,PCP #3,2024-11,flat / dead,2024/25
+kgmt_58,PCP #3,2024-12,flat / dead,2024/25
+kgmt_58,PCP #3,2025-01,flat / dead,2024/25
+kgmt_58,PCP #3,2025-02,flat / dead,2024/25
+kgmt_58,PCP #3,2025-03,flat / dead,2024/25
+kgmt_58,PCP #3,2025-04,flat / dead,2024/25
+kgmt_58,PCP #3,2025-05,flat / dead,2024/25
+kgmt_58,PCP #3,2025-06,flat / dead,2024/25
+kgmt_58,PCP #3,2025-07,flat / dead,2024/25
+kgmt_58,PCP #3,2025-08,flat / dead,2024/25
+kgmt_59,PCP #6,2021-01,OK,2020/21
+kgmt_59,PCP #6,2021-02,OK,2020/21
+kgmt_59,PCP #6,2021-03,OK,2020/21
+kgmt_59,PCP #6,2021-04,OK,2020/21
+kgmt_59,PCP #6,2021-05,OK,2020/21
+kgmt_59,PCP #6,2021-06,OK,2020/21
+kgmt_59,PCP #6,2021-07,OK,2020/21
+kgmt_59,PCP #6,2021-08,OK,2020/21
+kgmt_59,PCP #6,2021-09,OK,2020/21
+kgmt_59,PCP #6,2021-10,OK,2020/21
+kgmt_59,PCP #6,2021-11,OK,2021/22
+kgmt_59,PCP #6,2021-12,OK,2021/22
+kgmt_59,PCP #6,2022-01,OK,2021/22
+kgmt_59,PCP #6,2022-02,OK,2021/22
+kgmt_59,PCP #6,2022-03,OK,2021/22
+kgmt_59,PCP #6,2022-04,OK,2021/22
+kgmt_59,PCP #6,2022-05,OK,2021/22
+kgmt_59,PCP #6,2022-06,OK,2021/22
+kgmt_59,PCP #6,2022-07,OK,2021/22
+kgmt_59,PCP #6,2022-08,OK,2021/22
+kgmt_59,PCP #6,2022-09,flat / dead,2021/22
+kgmt_59,PCP #6,2022-10,flat / dead,2021/22
+kgmt_59,PCP #6,2022-11,flat / dead,2022/23
+kgmt_59,PCP #6,2022-12,flat / dead,2022/23
+kgmt_59,PCP #6,2023-01,flat / dead,2022/23
+kgmt_59,PCP #6,2023-02,flat / dead,2022/23
+kgmt_59,PCP #6,2023-03,flat / dead,2022/23
+kgmt_59,PCP #6,2023-04,flat / dead,2022/23
+kgmt_59,PCP #6,2023-05,flat / dead,2022/23
+kgmt_59,PCP #6,2023-06,flat / dead,2022/23
+kgmt_59,PCP #6,2023-07,flat / dead,2022/23
+kgmt_59,PCP #6,2023-08,flat / dead,2022/23
+kgmt_59,PCP #6,2023-09,flat / dead,2022/23
+kgmt_59,PCP #6,2023-10,flat / dead,2022/23
+kgmt_59,PCP #6,2023-11,flat / dead,2023/24
+kgmt_59,PCP #6,2023-12,flat / dead,2023/24
+kgmt_59,PCP #6,2024-01,flat / dead,2023/24
+kgmt_59,PCP #6,2024-02,flat / dead,2023/24
+kgmt_59,PCP #6,2024-03,flat / dead,2023/24
+kgmt_59,PCP #6,2024-04,flat / dead,2023/24
+kgmt_59,PCP #6,2024-05,flat / dead,2023/24
+kgmt_59,PCP #6,2024-06,too little data,2023/24
+kgmt_59,PCP #6,2024-08,OK,2023/24
+kgmt_59,PCP #6,2024-09,OK,2023/24
+kgmt_59,PCP #6,2024-10,OK,2023/24
+kgmt_59,PCP #6,2024-11,OK,2024/25
+kgmt_59,PCP #6,2024-12,OK,2024/25
+kgmt_59,PCP #6,2025-01,OK,2024/25
+kgmt_59,PCP #6,2025-02,OK,2024/25
+kgmt_59,PCP #6,2025-03,OK,2024/25
+kgmt_59,PCP #6,2025-04,OK,2024/25
+kgmt_59,PCP #6,2025-05,OK,2024/25
+kgmt_59,PCP #6,2025-06,OK,2024/25
+kgmt_59,PCP #6,2025-07,OK,2024/25
+kgmt_59,PCP #6,2025-08,OK,2024/25
+kgmt_59,PCP #6,2025-09,OK,2024/25
+kgmt_59,PCP #6,2025-10,OK,2024/25
+kgmt_59,PCP #6,2025-11,flat / dead,2025/26
+kgmt_59,PCP #6,2025-12,flat / dead,2025/26
+kgmt_59,PCP #6,2026-03,flat / dead,2025/26
+kgmt_59,PCP #6,2026-04,too little data,2025/26
+kgmt_60,PCP #5,2021-01,OK,2020/21
+kgmt_60,PCP #5,2021-02,OK,2020/21
+kgmt_60,PCP #5,2021-03,flat / dead,2020/21
+kgmt_60,PCP #5,2021-04,flat / dead,2020/21
+kgmt_60,PCP #5,2021-05,flat / dead,2020/21
+kgmt_60,PCP #5,2021-06,flat / dead,2020/21
+kgmt_60,PCP #5,2021-07,flat / dead,2020/21
+kgmt_60,PCP #5,2021-08,flat / dead,2020/21
+kgmt_60,PCP #5,2021-09,flat / dead,2020/21
+kgmt_60,PCP #5,2021-10,flat / dead,2020/21
+kgmt_60,PCP #5,2021-11,flat / dead,2021/22
+kgmt_60,PCP #5,2021-12,flat / dead,2021/22
+kgmt_60,PCP #5,2022-01,flat / dead,2021/22
+kgmt_60,PCP #5,2022-02,flat / dead,2021/22
+kgmt_60,PCP #5,2022-03,flat / dead,2021/22
+kgmt_60,PCP #5,2022-04,flat / dead,2021/22
+kgmt_60,PCP #5,2022-05,flat / dead,2021/22
+kgmt_60,PCP #5,2022-06,flat / dead,2021/22
+kgmt_60,PCP #5,2022-07,flat / dead,2021/22
+kgmt_60,PCP #5,2022-08,OK,2021/22
+kgmt_60,PCP #5,2022-09,OK,2021/22
+kgmt_60,PCP #5,2022-10,OK,2021/22
+kgmt_60,PCP #5,2022-11,OK,2022/23
+kgmt_60,PCP #5,2022-12,OK,2022/23
+kgmt_60,PCP #5,2023-01,OK,2022/23
+kgmt_60,PCP #5,2023-02,OK,2022/23
+kgmt_60,PCP #5,2023-03,OK,2022/23
+kgmt_60,PCP #5,2023-04,OK,2022/23
+kgmt_60,PCP #5,2023-05,OK,2022/23
+kgmt_60,PCP #5,2023-06,OK,2022/23
+kgmt_60,PCP #5,2023-07,OK,2022/23
+kgmt_60,PCP #5,2023-08,too little data,2022/23
+kgmt_60,PCP #5,2023-09,OK,2022/23
+kgmt_60,PCP #5,2023-10,OK,2022/23
+kgmt_60,PCP #5,2023-11,too little data,2023/24
+kgmt_60,PCP #5,2023-12,OK,2023/24
+kgmt_60,PCP #5,2024-01,OK,2023/24
+kgmt_60,PCP #5,2024-02,OK,2023/24
+kgmt_60,PCP #5,2024-03,OK,2023/24
+kgmt_60,PCP #5,2024-04,OK,2023/24
+kgmt_60,PCP #5,2024-05,OK,2023/24
+kgmt_60,PCP #5,2024-06,too little data,2023/24
+kgmt_60,PCP #5,2024-08,flat / dead,2023/24
+kgmt_60,PCP #5,2024-09,flat / dead,2023/24
+kgmt_60,PCP #5,2024-10,flat / dead,2023/24
+kgmt_60,PCP #5,2024-11,flat / dead,2024/25
+kgmt_60,PCP #5,2024-12,flat / dead,2024/25
+kgmt_60,PCP #5,2025-01,flat / dead,2024/25
+kgmt_60,PCP #5,2025-02,flat / dead,2024/25
+kgmt_60,PCP #5,2025-03,flat / dead,2024/25
+kgmt_60,PCP #5,2025-04,flat / dead,2024/25
+kgmt_60,PCP #5,2025-05,flat / dead,2024/25
+kgmt_60,PCP #5,2025-06,flat / dead,2024/25
+kgmt_60,PCP #5,2025-07,flat / dead,2024/25
+kgmt_60,PCP #5,2025-08,flat / dead,2024/25
+kgmt_60,PCP #5,2025-09,flat / dead,2024/25
+kgmt_60,PCP #5,2025-10,flat / dead,2024/25
+kgmt_60,PCP #5,2025-11,flat / dead,2025/26
+kgmt_60,PCP #5,2025-12,flat / dead,2025/26
+kgmt_60,PCP #5,2026-03,too little data,2025/26
+kgmt_60,PCP #5,2026-04,flat / dead,2025/26
+kgmt_97,PCP #28,2021-01,OK,2020/21
+kgmt_97,PCP #28,2021-02,OK,2020/21
+kgmt_97,PCP #28,2021-03,OK,2020/21
+kgmt_97,PCP #28,2021-04,OK,2020/21
+kgmt_97,PCP #28,2021-05,OK,2020/21
+kgmt_97,PCP #28,2021-06,OK,2020/21
+kgmt_97,PCP #28,2021-07,OK,2020/21
+kgmt_97,PCP #28,2021-08,OK,2020/21
+kgmt_97,PCP #28,2021-09,OK,2020/21
+kgmt_97,PCP #28,2021-10,OK,2020/21
+kgmt_97,PCP #28,2021-11,OK,2021/22
+kgmt_97,PCP #28,2021-12,OK,2021/22
+kgmt_97,PCP #28,2022-01,OK,2021/22
+kgmt_97,PCP #28,2022-02,OK,2021/22
+kgmt_97,PCP #28,2022-03,OK,2021/22
+kgmt_97,PCP #28,2022-04,OK,2021/22
+kgmt_97,PCP #28,2022-05,OK,2021/22
+kgmt_97,PCP #28,2022-06,OK,2021/22
+kgmt_97,PCP #28,2022-07,OK,2021/22
+kgmt_97,PCP #28,2022-08,OK,2021/22
+kgmt_97,PCP #28,2022-09,OK,2021/22
+kgmt_97,PCP #28,2022-10,OK,2021/22
+kgmt_97,PCP #28,2022-11,OK,2022/23
+kgmt_97,PCP #28,2022-12,OK,2022/23
+kgmt_97,PCP #28,2023-01,OK,2022/23
+kgmt_97,PCP #28,2023-02,OK,2022/23
+kgmt_97,PCP #28,2023-03,too little data,2022/23
+kgmt_97,PCP #28,2023-05,OK,2022/23
+kgmt_97,PCP #28,2023-06,OK,2022/23
+kgmt_97,PCP #28,2023-07,OK,2022/23
+kgmt_97,PCP #28,2023-08,OK,2022/23
+kgmt_97,PCP #28,2023-09,OK,2022/23
+kgmt_97,PCP #28,2023-10,OK,2022/23
+kgmt_97,PCP #28,2023-11,OK,2023/24
+kgmt_97,PCP #28,2023-12,OK,2023/24
+kgmt_97,PCP #28,2024-01,OK,2023/24
+kgmt_97,PCP #28,2024-02,OK,2023/24
+kgmt_97,PCP #28,2024-03,OK,2023/24
+kgmt_97,PCP #28,2024-04,OK,2023/24
+kgmt_97,PCP #28,2024-05,OK,2023/24
+kgmt_97,PCP #28,2024-06,too little data,2023/24
+kgmt_97,PCP #28,2024-08,too little data,2023/24
+kgmt_97,PCP #28,2024-09,OK,2023/24
+kgmt_97,PCP #28,2024-10,OK,2023/24
+kgmt_97,PCP #28,2024-11,OK,2024/25
+kgmt_97,PCP #28,2024-12,too little data,2024/25
+kgmt_97,PCP #28,2025-01,OK,2024/25
+kgmt_97,PCP #28,2025-02,OK,2024/25
+kgmt_97,PCP #28,2025-03,OK,2024/25
+kgmt_97,PCP #28,2025-04,OK,2024/25
+kgmt_97,PCP #28,2025-06,OK,2024/25
+kgmt_97,PCP #28,2025-07,OK,2024/25
+kgmt_97,PCP #28,2025-08,OK,2024/25
+kgmt_97,PCP #28,2025-09,OK,2024/25
+kgmt_97,PCP #28,2025-10,OK,2024/25
+kgmt_97,PCP #28,2025-12,OK,2025/26

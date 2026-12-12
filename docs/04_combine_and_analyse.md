@@ -1,0 +1,93 @@
+# Step 4. Satellite, stations and weather together
+
+## What I did
+
+I put the three tables from steps 1 to 3 together: one row is one station on one day. Then I asked two things. How much of the day-to-day change of NO₂ at a station can I explain with the satellite, and with the weather? And what happens to station NO₂ and to the satellite column on days with a shallow boundary layer compared with days with a deep one?
+
+Notebook: `notebooks/04_combine_and_analyse.ipynb`
+
+## How
+
+1. From the station data I kept only the months that passed my quality check in step 1.
+2. For each station and day I took the NO₂ value at 08 UTC, the hour closest to the satellite pass. As a check I also took the mean of 07, 08 and 09 UTC.
+3. I joined it with the satellite value of the same day (step 2) and the weather of the same day (step 3: boundary layer height, wind, 2 m temperature, inversion).
+4. Some stations show values close to 1 µg/m³ for many hours, which looks like a broken sensor. I dropped every station value below 3 µg/m³. This removed 1 reading in winter 2021/22, 11 in winter 2023/24 and 31 in summer 2021.
+5. I took logarithms of NO₂, of the satellite value and of the boundary layer height. NO₂ changes by factors, not by fixed amounts, and the log makes this easier to handle.
+6. Stations are very different from each other (near a road or not, near houses with coal stoves or not). I am interested in how a station changes from day to day, so I subtracted each station's own mean first.
+7. I fitted simple linear models for each season, from only the satellite up to the satellite plus all the weather, and compared how much of the change each one explains.
+8. To see how sure I am, I resampled the days 500 times and looked at the range of the coefficients. I resampled whole days, not single rows, because all stations share the same weather and the same satellite day.
+9. As a test on new stations, I left one station out, fitted the model on the others and predicted the one left out.
+10. For the direct comparison I took the third of the days with the lowest boundary layer (shallow) and the third with the highest (deep), for each season, and compared the medians.
+
+Table I used: `data/processed/combined_station_day.csv` (944 rows). After dropping values below 3 µg/m³ there are 871 rows: 346 in summer 2021 (75 days), 310 in winter 2021/22 (70 days) and 215 in winter 2023/24 (48 days).
+
+## Results
+
+Share of the day-to-day change that the model explains (R²):
+
+| Season | Satellite only | + boundary layer height | + wind and temperature | + inversion |
+|---|---|---|---|---|
+| Winter 2021/22 | 0.12 | 0.37 | 0.42 | 0.43 |
+| Winter 2023/24 | 0.28 | 0.34 | 0.49 | 0.50 |
+| Summer 2021 | 0.04 | 0.04 | 0.05 | 0.05 |
+
+The effect of the boundary layer height (coefficient on the log scale, with the 95% range from the resampling):
+
+| Season | Days | Coefficient | 95% range |
+|---|---|---|---|
+| Winter 2021/22 | 70 | −0.65 | −0.87 to −0.48 |
+| Winter 2023/24 | 48 | −0.30 | −0.59 to −0.07 |
+| Summer 2021 | 75 | 0.14 | −0.13 to 0.36 |
+
+Shallow days against deep days (change in the median, shallow compared with deep, with the 95% range from resampling days):
+
+| Season | Days used | Stations | Satellite column |
+|---|---|---|---|
+| Winter 2021/22 | 48 | +71% (+35 to +140) | −14% (−37 to +15) |
+| Winter 2023/24 | 32 | +43% (+10 to +131) | +29% (−13 to +107) |
+| Summer 2021 | 50 | +13% (−32 to +44) | +44% (+13 to +81) |
+
+What I see:
+
+- In winter 2021/22 the satellite alone explains 12% of the change at a station. With the boundary layer height it is 37%, three times more. With wind and temperature it is 42%.
+- The boundary layer coefficient in winter 2021/22 is −0.65. When the layer is half as deep, the station reads about 57% more NO₂ for the same satellite value. The simple physical picture (the same amount of NO₂ in a thinner layer) would give −1, so I am not far from it.
+- Winter 2023/24 is weaker. The coefficient is −0.30 and the satellite alone already explains 28%. This winter depends on the cleaning step: before I dropped the broken sensor readings, the coefficient was −0.61. I trust winter 2021/22 more.
+- In both winters the stations read more NO₂ on shallow days (+71% and +43%), and the range does not include zero. In winter 2021/22 this is true for all eight stations.
+- The satellite column does not follow the stations. On shallow days it is 14% lower in winter 2021/22 and 29% higher in winter 2023/24, and both ranges include zero. So I can only say that the column shows no clear change, not that it goes down.
+- In summer the boundary layer does nothing for the stations (the range includes zero). This is my control: in summer the layer is deep and does not limit anything. The satellite column is higher on the days with a shallower layer in summer (+44%). I do not know why. It shows that the satellite value changes with the weather in other ways too.
+- The inversion adds almost nothing once the boundary layer height is in the model. A low layer and an inversion are mostly the same thing seen in two ways.
+- Leaving one station out gives 0.35 in winter 2021/22 and 0.33 in winter 2023/24 for the model with the boundary layer, close to the fit on all stations. The model is not tuned to single stations.
+
+Figures:
+
+- `figures/04_scatter_by_blh_winter_2021_22.png`
+- `figures/04_explained_share_by_model.png`
+- `figures/04_blh_effect.png`
+- `figures/05_shallow_vs_deep_three_seasons.png`
+- `figures/05_scatter_by_layer.png`
+- `figures/05_per_station_shallow_vs_deep.png`
+- `figures/05_time_series_winter_2021_22.png`
+
+## Checks
+
+I repeated the fit with other choices (model with satellite and boundary layer, R² in winter 2021/22 and in winter 2023/24):
+
+- With the boundary layer height from the old cell (43.25 N, 77.0 E) the fit is worse in winter 2021/22 (0.27 instead of 0.37) and the same in winter 2023/24 (0.33 instead of 0.34).
+- Without PCP #2 (the station that lies just outside the city boundary) the numbers are almost the same (0.36 and 0.34).
+- With the mean of 07–09 UTC instead of the single hour 08 UTC the numbers are almost the same (0.36 and 0.35).
+- With the month added to the model, the boundary layer coefficient in winter 2021/22 stays almost the same (−0.62 instead of −0.65).
+- Permutation test: I mixed up the labels shallow and deep between the days 5000 times and counted how often a difference as large as the real one appears by chance. For the stations in winter 2021/22 this never happened (p below 0.001). For the satellite column it happened in about 6% of the cases (p about 0.06), so I do not call it a real difference.
+
+## Things to keep in mind
+
+- **A third of the change, not two thirds.** The rest comes from what is right next to the station (a road, a boiler) and from the size of a satellite pixel (about 5 km).
+- **The weather is coarse.** An ERA5 cell is 28 km wide and Almaty lies on a slope between two cells. The boundary layer height in the city can be different from the one I use. Studies in other mountain areas say ERA5 gives too deep a layer in the daytime in winter, so the limits of 284 m and 398 m are only approximate. The order of the days (shallow or deep) should be more reliable. I do not have measurements to check it.
+- **The days are not spread evenly over the months.** In winter 2021/22 most shallow days are in December and there are none in January, while the deep days are more in January and February. The month is in the model as a check and does not change the result, but the plain comparison of shallow and deep days is partly mixed with the calendar.
+- **The sample is small.** About 70 days per winter, and 32 to 48 days in the shallow and deep groups. Clouds and snow remove many days, so the ranges are wide. I have two winters only.
+- **Winter 2023/24 is weaker.** The satellite product there is version 2.6, which its authors say should be used with care. I compare seasons only inside each season. The result of this winter also depends on how I clean the broken sensor values.
+- **Not a cause.** The model says that days with a low layer have more NO₂ at the stations. It does not prove how much of this is the layer and how much is more heating or traffic on cold days. Temperature and wind are in the model, but they do not remove this fully.
+
+## Output files
+
+- `data/processed/combined_station_day.csv`: one row per station and day with satellite value, station value and weather (before dropping low values).
+- `data/processed/combined_station_day_with_inversion.csv`: the same table without station values below 3 µg/m³, with the inversion, the log columns and the BLH of the old cell, used by the models.

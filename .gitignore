@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/tropomi_*.tif
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.qgz~

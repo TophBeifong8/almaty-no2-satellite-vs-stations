@@ -1,0 +1,13 @@
+name: no2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - earthengine-api
+  - cdsapi
+  - xarray
+  - netcdf4
