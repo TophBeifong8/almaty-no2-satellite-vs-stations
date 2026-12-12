@@ -18,7 +18,7 @@ The short version and the captions are in [docs/06_portfolio_text.md](docs/06_po
 
 | Data | Source | What I use |
 |---|---|---|
-| Ground NO₂, hourly | [AirDatakz-OpenData](https://github.com/qazybekb/AirDatakz-OpenData), `almaty/no2.csv.gz` | 11 Kazhydromet stations, 2021–2026 |
+| Ground NO₂, hourly | [AirDatakz-OpenData](https://github.com/qazybekb/AirDatakz-OpenData), `almaty/no2.csv.gz`, version of 8 December 2026 (commit `113235c`) | 11 Kazhydromet stations, 2021–2026 |
 | Satellite NO₂ | Sentinel-5P TROPOMI, via Google Earth Engine | tropospheric NO₂ column |
 | Boundary layer, temperature | ERA5 (Copernicus Climate Data Store) | boundary layer height, wind, 2 m temperature, temperature on pressure levels (for the inversion) |
 | Daily bulletins | Kazhydromet daily air quality bulletins, 2023–2025 (collected by me) | cross-check only |
@@ -70,7 +70,7 @@ jupyter lab
 
 Open the notebooks in order. Step 3 sends the ERA5 requests and saves their ids in `data/raw/era5/request_ids.json`. Copernicus can take hours to answer, so I run the download cell again later until all files are there.
 
-The QGIS project also uses a terrain model of the area (`data/raw/dem_almaty.tif`, 48 MB) and a hillshade made from it (`data/processed/hillshade_almaty.tif`). They are too big for GitHub. To make them again: download the Copernicus GLO-30 elevation model for the area around the city (the OpenTopography plugin in QGIS does this), save it as `data/raw/dem_almaty.tif` and make the hillshade with the QGIS hillshade tool (settings are in [docs/05](docs/05_qgis_maps.md)).
+The QGIS project also uses a terrain model of the area (`data/raw/dem_almaty.tif`, 48 MB) and a hillshade made from it. The hillshade (13 MB) is in the repo (`data/processed/hillshade_almaty.tif`). The terrain model is too big for GitHub. To make it again: download the Copernicus GLO-30 elevation model for the area around the city (the OpenTopography plugin in QGIS does this), save it as `data/raw/dem_almaty.tif` and make the hillshade with the QGIS hillshade tool (settings are in [docs/05](docs/05_qgis_maps.md)).
 
 ## License
 
