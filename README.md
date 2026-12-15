@@ -74,3 +74,7 @@ Things to know:
 ## License
 
 The code is under the MIT license. The data belongs to its owners: Copernicus (Sentinel-5P, ERA5, GLO-30), Kazhydromet and AirDatakz, and OpenStreetMap contributors.
+
+## Use of AI tools
+
+Claude was used as a programming assistant for code review, debugging, and improving documentation. All methodological decisions and interpretation of results remain the author's responsibility.
