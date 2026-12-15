@@ -30,7 +30,7 @@ The short version and the captions are in [docs/06_portfolio_text.md](docs/06_po
 | `figures/` | plots and maps |
 | `qgis/` | QGIS project and styles |
 | `portfolio/` | project web page |
-| `environment.yml` | Python packages |
+| `environment.yml` | Python packages, with the exact versions I used (conda-forge, macOS) |
 
 ## Data
 

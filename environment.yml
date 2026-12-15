@@ -2,14 +2,14 @@ name: no2
 channels:
   - conda-forge
 dependencies:
-  - python=3.12
-  - pandas
-  - numpy
-  - matplotlib
-  - jupyterlab
-  - earthengine-api
-  - cdsapi
-  - xarray
-  - netcdf4
-  - geopandas
-  - rasterio
+  - python=3.12.16
+  - pandas=3.1.2
+  - numpy=2.5.5
+  - matplotlib=3.11.2
+  - jupyterlab=4.6.7
+  - earthengine-api=1.7.56
+  - cdsapi=0.7.7
+  - xarray=2026.12.0
+  - netcdf4=1.7.5
+  - geopandas=1.2.1
+  - rasterio=1.5.2
