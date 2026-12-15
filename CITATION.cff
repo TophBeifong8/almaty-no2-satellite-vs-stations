@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "NO2 over Almaty: TROPOMI satellite and ground stations"
+abstract: "Notebooks that compare the Sentinel-5P TROPOMI tropospheric NO2 column with hourly NO2 at Kazhydromet ground stations in Almaty, Kazakhstan, at the time of the satellite pass, and test how much ERA5 boundary layer height helps to explain the station values (summer 2021, winter 2021/22, winter 2023/24)."
+authors:
+  - family-names: Tashibayeva
+    given-names: Gaukhar
+license: MIT
+repository-code: "https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations"
+keywords:
+  - NO2
+  - TROPOMI
+  - Sentinel-5P
+  - ERA5
+  - boundary layer height
+  - air quality
+  - Almaty
+  - Google Earth Engine

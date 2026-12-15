@@ -73,7 +73,18 @@ Things to know:
 
 ## License
 
-The code is under the MIT license. The data belongs to its owners: Copernicus (Sentinel-5P, ERA5, GLO-30), Kazhydromet and AirDatakz, and OpenStreetMap contributors.
+The code (notebooks) is under the MIT license, see `LICENSE`. The data is not mine and keeps the license of its source. The files in `data/`, `figures/` and `portfolio/` contain data from these sources:
+
+| Data | License | Credit |
+|---|---|---|
+| Ground NO₂ (AirDatakz-OpenData, from Kazhydromet) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use only | AirData.kz. Open Air Quality Dataset for Kazakhstan. Global Shapers Almaty Hub, 2019–present. https://airdata.kz |
+| Sentinel-5P TROPOMI | [Copernicus Sentinel data licence](https://ads.atmosphere.copernicus.eu/licences/ec-sentinel): free use, credit required | Contains modified Copernicus Sentinel data (2021–2024), processed by ESA/KNMI, accessed through Google Earth Engine |
+| ERA5 | [CC BY 4.0](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) | Contains modified Copernicus Climate Change Service information (2021–2024). Hersbach et al. (2023), ERA5 hourly data on single levels ([doi:10.24381/cds.adbb2d47](https://doi.org/10.24381/cds.adbb2d47)) and on pressure levels ([doi:10.24381/cds.bd0915c6](https://doi.org/10.24381/cds.bd0915c6)) |
+| Copernicus GLO-30 DEM (hillshade) | [Copernicus DEM license](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf) | Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved |
+| City and district borders | [ODbL](https://opendatacommons.org/licenses/odbl/) | © OpenStreetMap contributors |
+| Basemap in the maps | Esri terms of use | Esri, HERE, Garmin, © OpenStreetMap contributors |
+
+The European Commission, ESA and ECMWF are not responsible for any use of this information. The daily Kazhydromet bulletins I used as a cross-check are not in this repository.
 
 ## Use of AI tools
 
