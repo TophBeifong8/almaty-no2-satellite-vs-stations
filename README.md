@@ -1,6 +1,6 @@
 # NO₂ over Almaty: satellite vs. ground stations
 
-Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, temperature inversions trap air near the ground, and pollution builds up. The TROPOMI satellite (Sentinel-5P) measures NO₂ in the whole air column. A ground station measures it only at the surface. I wanted to know why the two do not agree.
+Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, temperature inversions trap air near the ground, and pollution builds up. The TROPOMI satellite (Sentinel-5P) measures the tropospheric NO₂ column (from the ground up to about 10 km). A ground station measures it only at the surface. I wanted to know why the two do not agree.
 
 **Question:** Does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains?
 

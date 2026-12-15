@@ -2,7 +2,7 @@
 
 ## Short summary
 
-I compared NO₂ from the TROPOMI satellite with NO₂ from ground stations in Almaty at the satellite overpass time (08 UTC), and I added ERA5 weather to see what explains the difference. The satellite measures the whole air column. A station measures the air at the ground. They do not have to move together.
+I compared NO₂ from the TROPOMI satellite with NO₂ from ground stations in Almaty at the satellite overpass time (08 UTC), and I added ERA5 weather to see what explains the difference. The satellite measures the tropospheric NO₂ column (from the ground up to about 10 km). A station measures the air at the ground. They do not have to move together.
 
 My question was: does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains? In winter it helps a lot. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, I found no clear reaction of the stations to the layer height.
 

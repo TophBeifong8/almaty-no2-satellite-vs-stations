@@ -2,7 +2,7 @@
 
 ## What I did
 
-I took the weather over Almaty at 08 UTC for every day of my three seasons. The satellite sees the whole NO₂ column. A station only sees the air near the ground. The weather tells me how much of the column is close to the ground, so I need it to compare the two.
+I took the weather over Almaty at 08 UTC for every day of my three seasons. The satellite sees the tropospheric NO₂ column (from the ground up to about 10 km). A station only sees the air near the ground. The weather tells me how much of the column is close to the ground, so I need it to compare the two.
 
 - Data: ERA5, the weather reanalysis from Copernicus (Climate Data Store). Grid cell about 28 km.
 - Time: 08 UTC every day, close to the satellite pass.
@@ -55,7 +55,7 @@ I call the series from these two cells a regional proxy: it describes the weathe
 
 I do not use a fixed level like 850 hPa. For every day I take the temperature 35 hPa above the ground pressure in the cell, which is about 300 m above the ground. Then I subtract the temperature at 2 m. If the result is above zero, there is an inversion. This works in any cell, no matter how high the ground is.
 
-To get the temperature at that level I downloaded the temperature at 11 pressure levels (950 to 700 hPa, every 25 hPa) and interpolated between them.
+To get the temperature at that level I downloaded the temperature at 10 pressure levels (950 to 700 hPa, every 25 hPa, except 725 hPa, which ERA5 does not have) and interpolated between them.
 
 Results (cells north of the city, 92 / 120 / 91 days):
 
@@ -80,5 +80,5 @@ In summer the air 300 m up is always colder than the air at the ground, so there
 - `data/processed/era5_north_08utc.csv`: one row per day with BLH, 2 m temperature, wind speed and surface pressure, mean of the two cells north of the city. This is the weather I use in the analysis.
 - `data/processed/era5_inversion_08utc.csv`: one row per day with the inversion value (temperature 300 m above the ground minus temperature at 2 m).
 - `data/processed/era5_almaty_08utc.csv`: the same variables for the old cell (43.25 N, 77.0 E). I only keep it as a check. Its T850 and inversion columns are wrong (see above), do not use them.
-- `figures/03_blh_by_season.png`: boxplot of BLH by season.
+- `figures/03_blh_by_season.png`: boxplot of BLH by season, mean of the two cells north of the city.
 - `figures/03_era5_cells_map.png`: the ERA5 cells over the terrain of Almaty, with the cells I use and the first cell I tried.

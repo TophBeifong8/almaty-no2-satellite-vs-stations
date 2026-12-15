@@ -61,7 +61,7 @@ In notebook 05a I took the winter 2021/22 days at 08 UTC and sorted them by ERA5
 
 ### What I see
 
-Over the city the satellite column is not higher on shallow days. The average over the city box is 12.8 on shallow days and 15.1 on deep days, and only 13% of the cells are higher on shallow days. This is the opposite of what the stations show (see step 4). The grey areas have no valid satellite data.
+Over the city the satellite column is not higher on shallow days. The average over a box around the city (76.75–77.05 E, 43.15–43.42 N, only cells with a value in both maps) is 12.8 on shallow days and 15.1 on deep days, and only 13% of the cells are higher on shallow days. The code is at the end of `notebooks/05a_blh_composites.ipynb`. With the official city border instead of the box it is 10.2 and 12.3, and 16% of the cells, so the picture is the same. This is the opposite of what the stations show (see step 4). The grey areas have no valid satellite data.
 
 ### Things to keep in mind
 

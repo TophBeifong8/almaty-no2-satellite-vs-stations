@@ -60,7 +60,7 @@
     <h2>Study area and data</h2>
     <div class="text">
       <p>Almaty lies at the foot of the Ile-Alatau mountains. In winter, cold air stays under a lid, and pollution builds up near the ground.</p>
-      <p>A satellite measures NO₂ in the whole column of air above the city. A station measures the air at the ground. I wanted to know how well the two agree in winter, and how much of the difference comes from the depth of the layer where the pollution mixes.</p>
+      <p>A satellite measures the tropospheric NO₂ column above the city, from the ground up to about 10 km. A station measures the air at the ground. I wanted to know how well the two agree in winter, and how much of the difference comes from the depth of the layer where the pollution mixes.</p>
       <p>I used 11 stations of <a href="https://www.kazhydromet.kz/">Kazhydromet</a>, collected in the <a href="https://github.com/qazybekb/AirDatakz-OpenData">AirDatakz-OpenData</a> repository. The satellite data is the <a href="https://www.tropomi.eu/">TROPOMI</a> NO₂ column of <a href="https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-5p">Sentinel-5P</a>, taken from <a href="https://earthengine.google.com/">Google Earth Engine</a>. The weather is <a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels">ERA5</a> at 08 UTC, close to the satellite overpass. Winter 2021/22 is the main case. Winter 2023/24 is a second one, and summer 2021 is a control. I made the maps in <a href="https://qgis.org/">QGIS</a>.</p>
       <p class="hint">Click a figure to open it full size.</p>
     </div>
@@ -78,7 +78,7 @@
         <figcaption>Monthly quality of the hourly NO₂ data at 11 stations, 2021 to 2026. Frames: winters, November to February. Source: Kazhydromet via AirDatakz, my quality rules.</figcaption>
       </figure>
       <div>
-        <p>Many stations have months of flat or dead readings, so I checked every station month and kept only the good ones. I also dropped readings under 3 µg/m³, which look like a broken sensor.</p>
+        <p>Many stations have months of flat or dead readings, so I checked every station month and kept only the good ones. I also dropped readings under 3 µg/m³, which are not plausible for a city station and probably come from a faulty sensor.</p>
         <p>For each station and day I took the satellite value in a 3 km circle around the station, and the station value at 08 UTC. Then I added boundary layer height, wind and temperature from ERA5.</p>
       </div>
     </div>
@@ -101,7 +101,7 @@
   <section id="maps">
     <h2>Satellite NO₂ maps on shallow and deep days</h2>
     <div class="text">
-      <p>For winter 2021/22 I averaged the satellite column on the 40 shallowest and the 40 deepest days. Over the city the mean column is 12.8 on shallow days and 15.1 on deep days, in 10¹⁵ molecules/cm². Only 13% of the cells are higher on shallow days. The stations show the opposite.</p>
+      <p>For winter 2021/22 I averaged the satellite column on the 40 shallowest and the 40 deepest days. In a box around the city (76.75–77.05 E, 43.15–43.42 N) the mean column is 12.8 on shallow days and 15.1 on deep days, in 10¹⁵ molecules/cm². Only 13% of the cells are higher on shallow days. The stations show the opposite.</p>
     </div>
 
     <figure>
