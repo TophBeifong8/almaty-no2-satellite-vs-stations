@@ -4,7 +4,7 @@
 
 I compared NO₂ from the TROPOMI satellite with NO₂ from ground stations in Almaty at the satellite overpass time (08 UTC), and I added ERA5 weather to see what explains the difference. The satellite measures the whole air column. A station measures the air at the ground. They do not have to move together.
 
-My question was how much the boundary layer height explains of the mismatch between the satellite column and the stations. In winter it explains a lot of the station values. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, the stations do not react to the layer height.
+My question was: does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains? In winter it helps a lot. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, I found no clear reaction of the stations to the layer height.
 
 For one winter, the share of the station changes explained by the satellite alone was 12%. After I added boundary layer height it was 37%, and with wind, temperature and inversion it was 43%.
 
@@ -25,10 +25,10 @@ Mean tropospheric NO₂ column over Almaty, winter 2021/22. The pollution sits o
 Mean satellite NO₂ on the 40 days with the shallowest boundary layer (a), on the 40 days with the deepest one (b), and the difference (c). The column over the city is not higher on shallow days.
 
 **Figure 3. What the stations and the satellite do** (`05_shallow_vs_deep_three_seasons.png`)
-Change in NO₂ on shallow days compared with deep days, for the stations and for the satellite, in three seasons. Bars show the change in the median and lines show the 95% range from resampling days. In both winters the stations are higher on shallow days. The satellite has no steady change. In summer the stations do not change.
+Change in NO₂ on shallow days compared with deep days, for the stations and for the satellite, in three seasons. Bars show the change in the median and lines show the 95% range from resampling days. In both winters the stations are higher on shallow days. The satellite has no steady change. In summer the stations show no clear change.
 
 **Figure 4. How much each model explains** (`04_explained_share_by_model.png`)
-Share of the day-to-day changes at the stations that each model explains. The satellite alone explains little. Adding boundary layer height raises it a lot in winter. Wind, temperature and inversion add a bit more. In summer nothing helps.
+Share of the day-to-day changes at the stations that each model explains. The satellite alone explains little. Adding boundary layer height raises it a lot in winter. Wind, temperature and inversion add a bit more. In summer none of the models helps.
 
 **Figure 5. Satellite and stations by layer depth** (`05_scatter_by_layer.png`)
 Each dot is one station on one day. Colour shows shallow, middle or deep boundary layer. The shallow days sit higher at the stations, and the satellite value does not move with them in the same way.

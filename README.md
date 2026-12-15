@@ -2,9 +2,9 @@
 
 Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, temperature inversions trap air near the ground, and pollution builds up. The TROPOMI satellite (Sentinel-5P) measures NO₂ in the whole air column. A ground station measures it only at the surface. I wanted to know why the two do not agree.
 
-**Question:** to what extent does the height of the atmospheric boundary layer explain the mismatch between the satellite NO₂ column and the ground-level NO₂ in Almaty?
+**Question:** Does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains?
 
-**Status:** work in progress. In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer the layer makes no difference to the stations. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
+**Status:** work in progress. In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer I found no clear effect of the layer on the stations. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
 
 ## Main results
 
