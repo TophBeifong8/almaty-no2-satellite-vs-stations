@@ -60,7 +60,7 @@
     <h2>Study area and data</h2>
     <div class="text">
       <p>Almaty lies at the foot of the Ile-Alatau mountains. In winter, cold air stays under a lid, and pollution builds up near the ground.</p>
-      <p>A satellite measures the tropospheric NO₂ column above the city, from the ground up to about 10 km. A station measures the air at the ground. I wanted to know how well the two agree in winter, and how much of the difference comes from the depth of the layer where the pollution mixes.</p>
+      <p>A satellite measures the tropospheric NO₂ column above the city, from the ground up to about 10 km. A station measures the air at the ground. I wanted to know if the depth of the layer where the pollution mixes helps to explain the station values from the satellite column.</p>
       <p>I used 11 stations of <a href="https://www.kazhydromet.kz/">Kazhydromet</a>, collected in the <a href="https://github.com/qazybekb/AirDatakz-OpenData">AirDatakz-OpenData</a> repository. The satellite data is the <a href="https://www.tropomi.eu/">TROPOMI</a> NO₂ column of <a href="https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-5p">Sentinel-5P</a>, taken from <a href="https://earthengine.google.com/">Google Earth Engine</a>. The weather is <a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels">ERA5</a> at 08 UTC, close to the satellite overpass. Winter 2021/22 is the main case. Winter 2023/24 is a second one, and summer 2021 is a control. I made the maps in <a href="https://qgis.org/">QGIS</a>.</p>
       <p class="hint">Click a figure to open it full size.</p>
     </div>
@@ -78,8 +78,8 @@
         <figcaption>Monthly quality of the hourly NO₂ data at 11 stations, 2021 to 2026. Frames: winters, November to February. Source: Kazhydromet via AirDatakz, my quality rules.</figcaption>
       </figure>
       <div>
-        <p>Many stations have months of flat or dead readings, so I checked every station month and kept only the good ones. I also dropped readings under 3 µg/m³, which are not plausible for a city station and probably come from a faulty sensor.</p>
-        <p>For each station and day I took the satellite value in a 3 km circle around the station, and the station value at 08 UTC. Then I added boundary layer height, wind and temperature from ERA5.</p>
+        <p>Many stations have months of flat or implausible readings, so I checked every station month and kept only the good ones. I also dropped readings under 3 µg/m³, which are not plausible for a city station and probably come from a faulty sensor.</p>
+        <p>For each station and day I took the satellite value in a 3 km circle around the station, and the station value at 08 UTC. Then I added boundary layer height, wind, temperature and an inversion measure from ERA5.</p>
       </div>
     </div>
   </section>
@@ -106,7 +106,7 @@
 
     <figure>
       <a href="figures/blh-comparison.jpg" target="_blank" rel="noopener"><img src="figures/blh-comparison.jpg" alt="Three maps of Almaty: mean NO₂ column on shallow days, on deep days, and their difference"></a>
-      <figcaption>Mean TROPOMI NO₂ column on shallow days (a) and deep days (b), 10¹⁵ molecules/cm², and the difference (c). Winter 2021/22, 40 days each. Gray: no valid data. Sources: Copernicus Sentinel-5P, ERA5.</figcaption>
+      <figcaption>Mean TROPOMI NO₂ column on shallow days (a) and deep days (b), 10¹⁵ molecules/cm², and the difference (c). Winter 2021/22, 40 days each. Grey: no valid data. Sources: Copernicus Sentinel-5P, ERA5.</figcaption>
     </figure>
   </section>
 
@@ -118,7 +118,7 @@
         <figcaption>Share of day-to-day change in station NO₂ explained (R², station averages removed, logarithms). Sources: Kazhydromet via AirDatakz, Copernicus Sentinel-5P, ERA5.</figcaption>
       </figure>
       <div>
-        <p>In winter 2021/22 the satellite alone explains 12% of the day-to-day change at the stations. With boundary layer height it is 37%, and with wind, temperature and inversion 43%. In winter 2023/24 the numbers are 28% and 50%.</p>
+        <p>In winter 2021/22 the satellite alone explains 12% of the day-to-day change at the stations. With boundary layer height it is 37%, and with wind, temperature and inversion 43%. In winter 2023/24 it is 28% for the satellite alone, 34% with boundary layer height and 50% with everything.</p>
         <p>In summer none of the models helps: 4% to 5%.</p>
         <p>As a stricter test I left out one week at a time and predicted it from the other weeks. In winter 2021/22 the satellite alone then predicts almost nothing (1%), and with boundary layer height 30%.</p>
       </div>
@@ -135,7 +135,7 @@
         <tr><td>3 km</td><td>0.11 | 0.25</td><td>0.40 | 0.32</td><td>−8% | +20%</td></tr>
         <tr><td>5 km</td><td>0.10 | 0.25</td><td>0.39 | 0.32</td><td>−12% | +17%</td></tr>
       </table>
-      <p class="hint">Winter 2021/22 | winter 2023/24. The ranges of the satellite change include zero for every radius. All radii use the same station-days (254 and 196), the ones that have a valid satellite value for all three circles.</p>
+      <p class="hint">Winter 2021/22 | winter 2023/24. The ranges of the satellite change include zero for every radius. All radii use the same station-days (254 and 196), the ones that have a valid satellite value for all three circles. That is why the 3 km numbers are a bit different from the ones above.</p>
     </div>
   </section>
 
@@ -147,8 +147,10 @@
         <ul>
           <li>I also tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say that it does.</li>
           <li>I have two winters, and 8 stations that passed my quality check in winter 2021/22.</li>
-          <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city belong to the mountains. Using the four cells around the city gives a similar result. They are a regional proxy, not a measurement above each station.</li>
-          <li>Shallow days fall mostly in December. Adding month to the model barely changes the result.</li>
+          <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city lie partly in the mountains. Using the four cells around the city gives a similar result. They are a regional proxy, not a measurement above each station.</li>
+          <li>Shallow days fall mostly in December. Adding month to the model barely changes the result in winter 2021/22.</li>
+          <li>Winter 2023/24 is weaker and depends on the 3 µg/m³ limit for low station values. Winter 2021/22 stays the same for limits from 2 to 5 µg/m³.</li>
+          <li>In summer I found no clear effect, but with 75 days a small effect could stay hidden.</li>
           <li>The satellite product version changes between seasons, so I compare only within a season.</li>
         </ul>
       </div>
@@ -162,9 +164,9 @@
   <details>
     <summary>Glossary</summary>
     <dl>
-      <dt>Model</dt><dd>A linear regression of the logarithm of station NO₂ on the logarithm of the satellite column, boundary layer height, wind, 2 m temperature and an inversion measure. The station mean is removed first, so R² describes day-to-day change within a station. I checked it by leaving out one station at a time, and I built the intervals by resampling days 500 times.</dd>
+      <dt>Model</dt><dd>A linear regression of the logarithm of station NO₂ on the logarithm of the satellite column, boundary layer height, wind, 2 m temperature and an inversion measure. The station mean is removed first, so R² describes day-to-day change within a station. I checked it by leaving out one week at a time, and I built the intervals by resampling days 500 times.</dd>
       <dt>R²</dt><dd>The share of the day-to-day change that a model explains. 0 is nothing, 1 is everything.</dd>
-      <dt><a href="https://www.tropomi.eu/">TROPOMI</a></dt><dd>The instrument on the Sentinel-5P satellite. It measures the NO₂ column, the amount of NO₂ in the air from the ground up.</dd>
+      <dt><a href="https://www.tropomi.eu/">TROPOMI</a></dt><dd>The instrument on the Sentinel-5P satellite. It measures the tropospheric NO₂ column, the amount of NO₂ in the air from the ground up to about 10 km.</dd>
       <dt>Boundary layer height</dt><dd>The depth of the lowest layer of air where pollution mixes. When it is shallow, pollution stays close to the ground.</dd>
       <dt>Inversion</dt><dd>A layer of warm air above colder air near the ground. It acts like a lid.</dd>
       <dt><a href="https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels">ERA5</a></dt><dd>A weather reanalysis from Copernicus. I used it for boundary layer height, wind and temperature.</dd>
