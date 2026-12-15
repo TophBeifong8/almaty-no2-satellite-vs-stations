@@ -1,5 +1,7 @@
 # NO₂ over Almaty: satellite vs. ground stations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25236059.svg)](https://doi.org/10.5281/zenodo.25236059)
+
 Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, temperature inversions trap air near the ground, and pollution builds up. The TROPOMI satellite (Sentinel-5P) measures the tropospheric NO₂ column (from the ground up to about 10 km). A ground station measures it only at the surface. I wanted to know why the two do not agree.
 
 **Question:** Does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains?
@@ -70,6 +72,12 @@ Things to know:
 - Steps 2, 5a and 5b send the maps to Google Drive. Download them into `data/raw/` for QGIS.
 - The QGIS project needs the terrain model `data/raw/dem_almaty.tif` (48 MB, too big for GitHub). Download Copernicus GLO-30 for the area (for example with the OpenTopography plugin in QGIS). The hillshade made from it is in `data/processed/hillshade_almaty.tif`, settings in [docs/05](docs/05_qgis_maps.md).
 - Earth Engine stores the original TROPOMI processing, so the processor version changes between seasons (see [docs/02](docs/02_tropomi_at_stations.md)).
+
+## How to cite
+
+The code is archived on Zenodo: https://doi.org/10.5281/zenodo.25236059 (this DOI always points to the latest version).
+
+Tashibayeva, G. (2026). *NO2 over Almaty: TROPOMI satellite and ground stations (code)* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25236060
 
 ## License
 
