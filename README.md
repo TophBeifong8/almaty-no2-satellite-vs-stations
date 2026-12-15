@@ -14,63 +14,62 @@ Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, tempe
 
 The short version and the captions are in [docs/06_portfolio_text.md](docs/06_portfolio_text.md).
 
+## What is in this repository
+
+| Path | What it is |
+|---|---|
+| `notebooks/01_station_qc.ipynb` | quality check of the stations, marks broken sensors |
+| `notebooks/02_tropomi_at_stations.ipynb` | satellite NO₂ around each station (Earth Engine) |
+| `notebooks/03_era5_boundary_layer.ipynb` | ERA5 weather at 08 UTC (Copernicus Climate Data Store) |
+| `notebooks/04_combine_and_analyse.ipynb` | joins everything, models, figures and checks |
+| `notebooks/05a_blh_composites.ipynb` | satellite maps for shallow and deep days (Earth Engine) |
+| `notebooks/05b_buffer_sensitivity.ipynb` | 1, 3 and 5 km circles around the stations (Earth Engine) |
+| `docs/` | a short note for each step: what I did, results, limits |
+| `data/processed/` | small tables made by the notebooks |
+| `data/raw/` | four satellite GeoTIFFs used in QGIS. Other raw files are not here, the notebooks download them |
+| `figures/` | plots and maps |
+| `qgis/` | QGIS project and styles |
+| `portfolio/` | project web page |
+| `environment.yml` | Python packages |
+
 ## Data
 
-| Data | Source | What I use |
+| Data | Where it comes from | Used in |
 |---|---|---|
-| Ground NO₂, hourly | [AirDatakz-OpenData](https://github.com/qazybekb/AirDatakz-OpenData), `almaty/no2.csv.gz`, version of 8 December 2026 (commit `113235c`) | 11 Kazhydromet stations, 2021–2026 |
-| Satellite NO₂ | Sentinel-5P TROPOMI, via Google Earth Engine | tropospheric NO₂ column |
-| Boundary layer, temperature | ERA5 (Copernicus Climate Data Store) | boundary layer height, wind, 2 m temperature, temperature on pressure levels (for the inversion) |
-| Daily bulletins | Kazhydromet daily air quality bulletins, 2023–2025 (collected by author) | cross-check only |
+| Ground NO₂, hourly, 11 Kazhydromet stations | [AirDatakz-OpenData](https://github.com/qazybekb/AirDatakz-OpenData), `almaty/no2.csv.gz`, fixed version of 8 December 2026 (commit `113235c`) | 01, 04 |
+| Satellite NO₂ | Sentinel-5P TROPOMI, Google Earth Engine `COPERNICUS/S5P/OFFL/L3_NO2`, band `tropospheric_NO2_column_number_density` | 02, 05a, 05b |
+| Weather | ERA5 from the Copernicus Climate Data Store: `reanalysis-era5-single-levels` and `reanalysis-era5-pressure-levels`, 08 UTC, 2021–2024 | 03 |
+| Terrain | Copernicus GLO-30 elevation model (only for the QGIS maps, not in the repo) | QGIS |
+| City and district borders | © OpenStreetMap contributors | QGIS |
+| Daily air quality bulletins | Kazhydromet, 2023–2025 (collected by author) | cross-check only |
 
-## Steps
+Seasons: summer 2021 (June to August), winter 2021/22 (November to February) and winter 2023/24 (December to February).
 
-| # | Step | Notebook | Notes |
-|---|---|---|---|
-| 1 | Quality check of the stations | `notebooks/01_station_qc.ipynb` | [docs/01_station_qc.md](docs/01_station_qc.md) |
-| 2 | TROPOMI at the stations | `notebooks/02_tropomi_at_stations.ipynb` | [docs/02_tropomi_at_stations.md](docs/02_tropomi_at_stations.md) |
-| 3 | ERA5 boundary layer | `notebooks/03_era5_boundary_layer.ipynb` | [docs/03_era5_boundary_layer.md](docs/03_era5_boundary_layer.md) |
-| 4 | Satellite, stations and weather together | `notebooks/04_combine_and_analyse.ipynb` | [docs/04_combine_and_analyse.md](docs/04_combine_and_analyse.md) |
-| 5 | Maps in QGIS | `notebooks/05a_blh_composites.ipynb`, `qgis/almaty_no2.qgz` | [docs/05_qgis_maps.md](docs/05_qgis_maps.md) |
-| 5b | Size of the circle around the station (1, 3, 5 km) | `notebooks/05b_buffer_sensitivity.ipynb` | [docs/05b_buffer_sensitivity.md](docs/05b_buffer_sensitivity.md) |
-| 6 | Summary and figure captions | | [docs/06_portfolio_text.md](docs/06_portfolio_text.md) |
+## How to reproduce
 
-## Folder structure
+**Quick way, no accounts needed.** The tables from steps 1 to 3 are in `data/processed/`. Notebook 04 runs from them and gives all numbers and figures of the analysis. Only check E in section 11 needs the ERA5 file from step 3.
 
-```
-NO2 project/
-├── README.md          this file
-├── docs/              plain-language notes for each step
-├── notebooks/         one notebook per step, run in order
-├── data/raw/          downloaded files (the notebooks download them, only the three small satellite maps are on GitHub)
-├── data/processed/    small result tables
-├── figures/           plots and maps
-├── qgis/              QGIS project and styles
-└── environment.yml    Python packages
-```
+**Full way, from the raw data.**
 
-## How to run
+1. Install conda and make the environment:
+   ```
+   conda env create -f environment.yml
+   conda activate no2
+   ```
+2. For steps 2, 5a and 5b: a Google Earth Engine account and a Google Cloud project registered for Earth Engine. Put the project name in the terminal before you start Jupyter:
+   ```
+   export EE_PROJECT=name-of-your-project
+   ```
+   The first time, uncomment `ee.Authenticate()` in notebook 02.
+3. For step 3: a Copernicus Climate Data Store account. Notebook 03 says how to save the key.
+4. Start Jupyter with `jupyter lab` and run the notebooks in order: 01, 02, 03, 04, 05a, 05b.
 
-You need three things first:
+Things to know:
 
-- a Google Earth Engine account and a Google Cloud project that is registered for Earth Engine
-- a Copernicus Climate Data Store account (step 3 asks for the token and says how to get it)
-- Python with conda
-
-Then, in the terminal:
-
-```
-conda env create -f environment.yml
-conda activate no2
-export EE_PROJECT=name-of-your-google-cloud-project
-jupyter lab
-```
-
-`export` sets a variable for this terminal window. The notebooks 02, 05a and 05b read the project name from it, so my own project name is not in the code. The first time, uncomment `ee.Authenticate()` in notebook 02 and log in.
-
-Open the notebooks in order. Step 3 sends the ERA5 requests and saves their ids in `data/raw/era5/request_ids.json`. Copernicus can take hours to answer, so I run the download cell again later until all files are there.
-
-The QGIS project also uses a terrain model of the area (`data/raw/dem_almaty.tif`, 48 MB) and a hillshade made from it. The hillshade (13 MB) is in the repo (`data/processed/hillshade_almaty.tif`). The terrain model is too big for GitHub. To make it again: download the Copernicus GLO-30 elevation model for the area around the city (the OpenTopography plugin in QGIS does this), save it as `data/raw/dem_almaty.tif` and make the hillshade with the QGIS hillshade tool (settings are in [docs/05](docs/05_qgis_maps.md)).
+- Step 3 waits in the Copernicus queue, which can take hours. Run the download cell again later.
+- Steps 2, 5a and 5b send the maps to Google Drive. Download them into `data/raw/` for QGIS.
+- The QGIS project needs the terrain model `data/raw/dem_almaty.tif` (48 MB, too big for GitHub). Download Copernicus GLO-30 for the area (for example with the OpenTopography plugin in QGIS). The hillshade made from it is in `data/processed/hillshade_almaty.tif`, settings in [docs/05](docs/05_qgis_maps.md).
+- Earth Engine stores the original TROPOMI processing, so the processor version changes between seasons (see [docs/02](docs/02_tropomi_at_stations.md)).
 
 ## License
 
