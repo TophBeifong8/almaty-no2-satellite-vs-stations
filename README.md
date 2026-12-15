@@ -4,7 +4,7 @@ Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, tempe
 
 **Question:** Does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains?
 
-**Status:** work in progress. In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer I found no clear effect of the layer on the stations. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
+**Status:** In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer I found no clear effect of the layer on the stations. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
 
 ## Main results
 
@@ -21,7 +21,7 @@ The short version and the captions are in [docs/06_portfolio_text.md](docs/06_po
 | Ground NO₂, hourly | [AirDatakz-OpenData](https://github.com/qazybekb/AirDatakz-OpenData), `almaty/no2.csv.gz`, version of 8 December 2026 (commit `113235c`) | 11 Kazhydromet stations, 2021–2026 |
 | Satellite NO₂ | Sentinel-5P TROPOMI, via Google Earth Engine | tropospheric NO₂ column |
 | Boundary layer, temperature | ERA5 (Copernicus Climate Data Store) | boundary layer height, wind, 2 m temperature, temperature on pressure levels (for the inversion) |
-| Daily bulletins | Kazhydromet daily air quality bulletins, 2023–2025 (collected by me) | cross-check only |
+| Daily bulletins | Kazhydromet daily air quality bulletins, 2023–2025 (collected by author) | cross-check only |
 
 ## Steps
 
