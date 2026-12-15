@@ -47,7 +47,7 @@ Seasons: summer 2021 (June to August), winter 2021/22 (November to February) and
 
 ## How to reproduce
 
-**Quick way, no accounts needed.** The tables from steps 1 to 3 are in `data/processed/`. Notebook 04 runs from them and gives all numbers and figures of the analysis. Only check E in section 11 needs the ERA5 file from step 3.
+**Quick way, no accounts needed.** The tables from steps 1 to 3 are in `data/processed/` in the [GitHub repository](https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations). The Zenodo archive has the code only, without `data/` and `portfolio/`. Notebook 04 runs from them and gives all numbers and figures of the analysis. Only check E in section 11 needs the ERA5 file from step 3.
 
 **Full way, from the raw data.**
 

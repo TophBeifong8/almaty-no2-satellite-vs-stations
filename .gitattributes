@@ -1,0 +1,3 @@
+# keep data and the web page out of the release archive (Zenodo gets the code only)
+data/ export-ignore
+portfolio/ export-ignore
