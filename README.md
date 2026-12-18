@@ -77,7 +77,7 @@ Things to know:
 
 The code is archived on Zenodo: https://doi.org/10.5281/zenodo.25236059 (this DOI always points to the latest version).
 
-Tashibayeva, G. (2026). *NO2 over Almaty: TROPOMI satellite and ground stations (code)* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25236059
+Tashibayeva, G. (2026). *NO2 over Almaty: TROPOMI satellite and ground stations (code)* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25369982
 
 ## License
 

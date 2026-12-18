@@ -15,6 +15,9 @@ identifiers:
     value: "10.5281/zenodo.25236059"
     description: "All versions (always the latest)"
   - type: doi
+    value: "10.5281/zenodo.25369982"
+    description: "Version 1.0.2"
+  - type: doi
     value: "10.5281/zenodo.25236060"
     description: "Version 1.0.1 (older)"
 repository-code: "https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations"
