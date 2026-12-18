@@ -6,7 +6,7 @@ I compared NO₂ from the TROPOMI satellite with NO₂ from ground stations in A
 
 My question was: does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains? In winter it helps a lot. When the layer is shallow, the stations read much more NO₂ (about +71% in winter 2021/22 and +43% in winter 2023/24, comparing the shallowest third of days with the deepest third). The satellite column does not follow: the change is small and its sign is different in the two winters. In summer 2021, which I used as a control, I found no clear reaction of the stations to the layer height.
 
-For one winter, the share of the station changes explained by the satellite alone was 12%. After I added boundary layer height it was 37%, and with wind, temperature and inversion it was 43%.
+For one winter, the share of the station changes explained by the satellite alone was 12%. After I added boundary layer height it was 37%, and with wind, temperature and inversion it was 43%. When I predict weeks that were left out of the fit, the satellite alone explains 1% and with boundary layer height 30%.
 
 ## Limits
 
@@ -14,6 +14,9 @@ For one winter, the share of the station changes explained by the satellite alon
 - ERA5 cells are about 28 km wide, and Almaty lies at the foot of the mountains, so one number per day is rough.
 - I compare seasons only within a season, because the satellite product version changes between them.
 - I tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say it does.
+- The satellite only sees clear days, and on these days the stations read more NO₂ than on the others. My results are about clear days.
+- The TROPOMI column is calculated with an NO₂ profile from a coarse global model, and snow makes it harder. Part of the gap between the column and the stations may come from this.
+- Neighbouring days have similar weather. When I resample whole weeks, winter 2023/24 is close to zero, so I trust winter 2021/22 much more.
 - This shows a link, not a proof of cause.
 
 ## Figure captions

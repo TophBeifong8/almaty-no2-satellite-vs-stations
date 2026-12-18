@@ -147,9 +147,11 @@
         <ul>
           <li>I also tested if the link between the satellite and the stations gets weaker on shallow days. The range of that effect includes zero in both winters, so I cannot say that it does.</li>
           <li>I have two winters, and 8 stations that passed my quality check in winter 2021/22.</li>
+          <li>The satellite only sees clear days. On these days the stations read more NO₂ than on cloudy days, so my results are about clear days.</li>
+          <li>The TROPOMI column is calculated with an NO₂ profile from a coarse global model, and snow makes it harder. Part of the gap between the column and the stations may come from this, not from the air.</li>
           <li>One ERA5 cell is about 28 km wide. I take the weather from two cells just north of the city, on the plain, because the cells over the city lie partly in the mountains. Using the four cells around the city gives a similar result. They are a regional proxy, not a measurement above each station.</li>
           <li>Shallow days fall mostly in December. Adding month to the model barely changes the result in winter 2021/22.</li>
-          <li>Winter 2023/24 is weaker and depends on the 3 µg/m³ limit for low station values. Winter 2021/22 stays the same for limits from 2 to 5 µg/m³.</li>
+          <li>Winter 2023/24 is weaker. It depends on the 3 µg/m³ limit for low station values, and when I resample whole weeks instead of days its boundary layer effect is close to zero. Winter 2021/22 stays the same for limits from 2 to 5 µg/m³.</li>
           <li>In summer I found no clear effect, but with 75 days a small effect could stay hidden.</li>
           <li>The satellite product version changes between seasons, so I compare only within a season.</li>
         </ul>

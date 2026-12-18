@@ -7,8 +7,8 @@ authors:
   - family-names: Tashibayeva
     given-names: Gaukhar
 license: MIT
-version: "1.0.1"
-date-released: "2026-12-15"
+version: "1.0.2"
+date-released: "2026-12-18"
 doi: "10.5281/zenodo.25236059"
 identifiers:
   - type: doi
@@ -16,7 +16,7 @@ identifiers:
     description: "All versions (always the latest)"
   - type: doi
     value: "10.5281/zenodo.25236060"
-    description: "Version 1.0.1"
+    description: "Version 1.0.1 (older)"
 repository-code: "https://github.com/TophBeifong8/almaty-no2-satellite-vs-stations"
 keywords:
   - NO2

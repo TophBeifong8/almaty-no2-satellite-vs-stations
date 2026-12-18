@@ -6,7 +6,7 @@ Almaty sits in a basin at the foot of the Ile-Alatau mountains. In winter, tempe
 
 **Question:** Does adding the height of the boundary layer help to explain ground-level NO₂ from the satellite NO₂ column in Almaty, a city at the foot of the mountains?
 
-**Status:** In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer I found no clear effect of the layer on the stations. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
+**Status:** In winter 2021/22, the boundary layer height raises the share of day-to-day change at the stations that I can explain from 12% (satellite alone) to 37%. When I predict weeks that were left out of the fit, it is 1% with the satellite alone and 30% with the boundary layer height. On days with a shallow boundary layer the stations read more NO₂ in both winters, but the satellite column does not follow. In summer I found no clear effect of the layer on the stations. The results are for clear days only (the satellite needs a clear sky), and winter 2023/24 is much less certain than winter 2021/22. I also tested if the link between the satellite and the stations gets weaker on shallow days. The result is not clear: the range of the effect includes zero in both winters ([docs/04](docs/04_combine_and_analyse.md)).
 
 ## Main results
 
@@ -77,7 +77,7 @@ Things to know:
 
 The code is archived on Zenodo: https://doi.org/10.5281/zenodo.25236059 (this DOI always points to the latest version).
 
-Tashibayeva, G. (2026). *NO2 over Almaty: TROPOMI satellite and ground stations (code)* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25236060
+Tashibayeva, G. (2026). *NO2 over Almaty: TROPOMI satellite and ground stations (code)* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25236059
 
 ## License
 
