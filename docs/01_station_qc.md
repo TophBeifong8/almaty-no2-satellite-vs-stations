@@ -41,7 +41,7 @@ A month is bad if any of these rules fires. I check them in this order and recor
 
 ## How I chose the thresholds
 
-I set them by hand after looking at the daily-cycle plots, so that they separate working stations from implausible ones with a clear margin. They are my judgement, not an official standard. A good robustness check is to change them (for example 3 or 10 instead of 5) and see if my choice of winter stays the same.
+I set them by hand after looking at the daily-cycle plots, so that they separate working stations from implausible ones with a clear margin. They are my judgement, not an official standard. To check this, I changed the limit of 5 µg/m³ in rules 2 and 3 to 3 and to 10 µg/m³. In my three seasons, 3 gives exactly the same good months as 5. With 10, all winter months stay the same, and only three summer months are lost (one station in each summer month). So my choice of winters does not depend on this limit.
 
 ## What this check cannot catch
 
