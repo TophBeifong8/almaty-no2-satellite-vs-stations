@@ -25,7 +25,7 @@ For one winter, the share of the station changes explained by the satellite alon
 Mean tropospheric NO₂ column over Almaty, winter 2021/22. The pollution sits over the city and drops at the mountains. Pale areas have no valid satellite data (snow or cloud). Blue dots are the stations I used, grey dots are the ones that failed my quality check.
 
 **Figure 2. Shallow days and deep days** (`blh_comparison.png`)
-Mean satellite NO₂ on the 40 days with the shallowest boundary layer (a), on the 40 days with the deepest one (b), and the difference (c). The column over the city is not higher on shallow days.
+Mean satellite NO₂ on the shallowest third of winter days (a), on the deepest third (b), and the difference (c). Each group has 40 days, but the satellite sees the city on only about 26 shallow and 22 deep days, and each pixel is a mean of its own clear days. The column over the city is not higher on shallow days. Shallow days are mostly in December and deep days mostly in February and November, so the time of the winter is mixed in.
 
 **Figure 3. What the stations and the satellite do** (`05_shallow_vs_deep_three_seasons.png`)
 Change in NO₂ on shallow days compared with deep days, for the stations and for the satellite, in three seasons. Bars show the change in the median and lines show the 95% range from resampling days. In both winters the stations are higher on shallow days. The satellite has no steady change. In summer the stations show no clear change.
